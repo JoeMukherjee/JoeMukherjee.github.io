@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pritam (Joe) Mukherjee, AI agent and harness engineer</title>
+<meta name="description" content="Pritam (Joe) Mukherjee builds agent harnesses, memory systems, causal ML and fast inference. Projects, a field guide to harness engineering, and 198 references to explore.">
+<meta name="theme-color" content="#f9c440">
+<link rel="canonical" href="https://joemukherjee.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pritam (Joe) Mukherjee, AI agent and harness engineer">
+<meta property="og:description" content="Dive from the surface to the sea floor: projects, a field guide to harness engineering, 198 references as a living graph, and three small games.">
+<meta property="og:url" content="https://joemukherjee.github.io/">
+<meta property="og:image" content="https://joemukherjee.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="vendor/d3.min.js" defer></script>
+<script src="js/main.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sky" aria-hidden="true"><i class="sun"></i></div>
+<div class="water" aria-hidden="true"></div>
+<div class="name-layer">
+  <h1 id="name" aria-label="Pritam Mukherjee"><span class="l1" aria-hidden="true">PRITAM</span><span class="l2" aria-hidden="true">MUKHERJEE</span></h1>
+</div>
+<svg class="flat-sea" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true"><path fill="#1b929a" d="M0 90C120 40 240 40 380 84s260 60 400 10 260-60 380-16 200 40 280 10V520H0Z"/><path fill="#0f7f88" d="M0 190c140-60 260-20 420 10s300 0 440-34 280 20 380 30 150-10 200-30V520H0Z"/><path fill="#063c4a" d="M0 320c180-60 340-10 500 14s300-6 460-30 300 10 480 36V520H0Z"/></svg>
+<canvas id="sea" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="gauge" aria-label="Depth chart of this page">
+  <button class="gauge-toggle" aria-expanded="false" aria-controls="gauge-list"><span class="m"><b id="depth">0</b> m</span><span class="w">Chart</span></button>
+  <ol id="gauge-list">
+    <li><a href="#surface" data-m="0">Surface</a></li>
+    <li><a href="#who" data-m="20">Who</a></li>
+    <li><a href="#works" data-m="200">Work at Dotsin</a></li>
+    <li><a href="#lakehouse" data-m="1000">Lakehouse</a></li>
+    <li><a href="#opensource" data-m="1500">Open source</a></li>
+    <li><a href="#harness" data-m="2000">Harness guide</a></li>
+    <li><a href="#research" data-m="3000">Research</a></li>
+    <li><a href="#library" data-m="4000">Library</a></li>
+    <li><a href="#games" data-m="5000">Games</a></li>
+    <li><a href="#seabed" data-m="6000">Contact</a></li>
+  </ol>
+</nav>
+<button class="still" id="still" aria-pressed="false">Still the water</button>
+
+<main id="main">
+
+<section id="surface" class="surface" aria-label="Introduction">
+  <div class="hail">
+    <p class="role">AI agent and harness engineer</p>
+    <p class="aka">goes by Joe, works from Bengaluru</p>
+  </div>
+  <p class="dive"><a href="#who">Dive in</a><span>The page goes down 6,000 metres. The ship follows your pointer.</span></p>
+</section>
+
+<section id="who" class="deep who" data-form="0" data-side="1">
+  <div class="col">
+    <h2>I build the part of an agent that isn&rsquo;t the model.</h2>
+    <p>The loop, the memory, the tools, the gates and the tests around it. That is the harness, and it usually decides whether an agent survives contact with real work.</p>
+    <p>I&rsquo;m an AI Engineer at Dotsin.ai&nbsp;x&nbsp;Assessli, building agent harnesses, memory, causal embeddings and fast inference on Intel Xeon. In public there are open-source agents, two co-authored arXiv papers and the notes on this page.</p>
+    <p class="links"><a href="https://github.com/JoeMukherjee">GitHub</a><a href="https://www.linkedin.com/in/joe-mukherjee786/">LinkedIn</a><a href="mailto:pritammukherjeejoey786@gmail.com">Email</a></p>
+  </div>
+</section>
+
+<section id="numbers" class="deep scale">
+  <div class="col wide"><h2>Before and after, to scale</h2><p>Every pair of bars is drawn in true proportion. Some of the second ones are hard to see, which is the idea.</p></div>
+  <ol>
+    <li style="--a:100.000%;--b:0.751%"><h3>One embedding query</h3><p class="ba"><s>1,366.6 ms</s> <b><span data-from="1366.6" data-to="10.26" data-dp="2" data-pre="">10.26</span> ms</b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">BioBERT on an Intel Xeon 6737P with AMX, PyTorch against OpenVINO. 133 times faster. <a href="https://arxiv.org/abs/2606.09672">Published</a>.</p></li>
+    <li style="--a:100.000%;--b:0.382%"><h3>A vector search round trip</h3><p class="ba"><s>340 ms</s> <b><span data-from="340" data-to="1.3" data-dp="1" data-pre="">1.3</span> ms</b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">After moving the vector store onto the same private network as the service. The 340 is approximate.</p></li>
+    <li style="--a:100.000%;--b:5.660%"><h3>Tokens to read a plate of food</h3><p class="ba"><s>53,000</s> <b><span data-from="53000" data-to="3000" data-dp="0" data-pre="">3,000</span></b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">Per thali, approximate. Several model calls became one streamed call.</p></li>
+    <li style="--a:100.000%;--b:22.727%"><h3>Cost to read a plate of food</h3><p class="ba"><s>$0.022</s> <b><span data-from="0.022" data-to="0.005" data-dp="3" data-pre="$">$0.005</span></b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">Model cost per image, same change.</p></li>
+    <li style="--a:100.000%;--b:10.667%"><h3>Time to the first dish</h3><p class="ba"><s>45 s</s> <b><span data-from="45" data-to="4.8" data-dp="1" data-pre="">4.8</span> s</b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">About 45 seconds before. 4.8 is one run on the production service. The usual range is 4 to 8.</p></li>
+    <li style="--a:100.000%;--b:9.713%"><h3>Restoring a graph of 2.16 million nodes</h3><p class="ba"><s>2,687 s</s> <b><span data-from="2687" data-to="261" data-dp="0" data-pre="">261</span> s</b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">Nothing lost either way. 2 cores before, a 16-vCPU machine after, so part of this is hardware.</p></li>
+    <li style="--a:100.000%;--b:30.449%"><h3>Error in estimated grams of food</h3><p class="ba"><s>62.4%</s> <b><span data-from="62.4" data-to="19.0" data-dp="1" data-pre="">19.0</span>%</b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">Mean absolute percentage error on a 141-image test set.</p></li>
+    <li style="--a:25.501%;--b:100.000%"><h3>Requests served per second</h3><p class="ba"><s>2,581</s> <b><span data-from="2581" data-to="10121" data-dp="0" data-pre="">10,121</span></b></p><div class="bars" aria-hidden="true"><i></i><i></i></div><p class="cond">600 clients at once, embedding server on Xeon with AMX. PyTorch FP32 before, OpenVINO INT8 after. Median wait fell from 213 to 58 ms.</p></li>
+  </ol>
+</section>
+
+<section id="works" class="works">
+  <div class="deep lead" data-form="1"><div class="col wide"><h2>What I&rsquo;ve built at Dotsin</h2><p>Dotsin is a personal intelligence app for phone, browser and WhatsApp. These are some of the systems I built for it. The scenes are illustrations. The figures are measured, and each one says under what conditions. Scroll to run a scene, and scroll back to run it in reverse.</p></div></div>
+  <article class="act"><div><h3>Distance that means cause</h3><p>A hard deadline at night and a drop in heart-rate variability the next day share no words, so a search by wording can miss the link. A short causal path joins them all the same: pressure, then cortisol, then the heart.</p><p>We retrained the embedding on links from a knowledge graph. A real path pulls two ideas together. Something that only sounds related, like market volatility, drifts away.</p><p class="figs"><b>1.05&times; <i>to</i> 2.30&times;</b><span>similarity within a domain against across domains, before and after. <a href="https://arxiv.org/abs/2606.09672">From the paper</a>. The chain is one shown in Dotsin&rsquo;s <a href="https://www.dotsin.ai/graph-explorer">public graph explorer</a>.</span></p></div></article>
+  <article class="act"><div><h3>133 answers in the time of one</h3><p>Same model, same Intel Xeon. While PyTorch finishes one query, OpenVINO on the chip&rsquo;s AMX units finishes 133. I built the benchmark suite, ran every measurement on both test machines and led the analysis.</p><p class="figs"><b>1,366.6 <i>to</i> 10.26 ms</b><span>one BioBERT query, <a href="https://arxiv.org/abs/2606.09672">published</a>. PubMedBERT came out 122 times faster and ELECTRA 107.</span></p><p class="figs"><b>11,590 a second</b><span>sentences embedded by eight workers at batch size 256</span></p></div></article>
+  <article class="act"><div><h3>A machine that doubts itself</h3><p>Causal discovery and hypothesis testing, run by an AI harness that evolves. Take a chain like Slack pings, constant switching, lost focus. Every arrow has to hold up against the data on its own, and the weak ones fall.</p><p>Then the harness changes how it searches, and goes again.</p><p class="figs"><b>0.750 <i>to</i> 0.875</b><span>held-out score of a self-improving harness I built, tested in a simulated world where the true causes are known</span></p></div></article>
+  <article class="act"><div><h3>A feed that asks when, and why</h3><p>The same comment can send a student back to rewrite for two hours, or make them shut the document and avoid it for three days. <a href="https://arxiv.org/abs/2605.27580">Our second paper</a> opens there: what helps depends on the state someone is in.</p><p>So I built a feed engine that routes by timing and cause. A post has to fit this moment, and there has to be a reason it matters to this person.</p></div></article>
+  <article class="act"><div><h3>A thali, read in seconds</h3><p>Photograph a plate and the nutrition engine separates it into dishes, naming the first while it is still working on the rest. Many model calls became one streamed call, so it got quicker and cheaper together.</p><p class="figs"><b>53,000 <i>to</i> 3,000 tokens</b><span>a plate, both approximate. Cost per image fell from $0.022 to $0.005.</span></p><p class="figs"><b>45 <i>to</i> 4&ndash;8 seconds</b><span>to the first dish</span></p></div></article>
+  <article class="act"><div><h3>Many agents, sealed rooms</h3><p>A user hands over a task and an orchestrator splits it across agents. Any script they write is security-checked, then runs in a sandbox. A bad one goes nowhere. Tool calls over MCP run side by side, so one slow tool doesn&rsquo;t hold up the rest.</p><p class="figs"><b>45&ndash;85% cheaper</b><span>model spend on browser-automation and classification pipelines, once small fast models took the easy steps. Quality stayed at about 95% of a frontier model.</span></p></div></article>
+  <div class="deep also">
+    <div class="col wide"><h2>And these</h2></div>
+    <dl>
+      <div><dt>Podcasts you can interrupt</dt><dd>Turns content into a spoken conversation. Cut in, ask the speakers something, and they answer before carrying on.</dd></div>
+      <div><dt>A people scout with global reach</dt><dd>Filtered search for the right person, anywhere in the world.</dd></div>
+      <div><dt>What to eat next</dt><dd>Nutrition recommendations that weigh where you are, your mood, your body and your mind.</dd></div>
+      <div><dt>Pictures of your own life</dt><dd>A self-visualisation engine that works from a person&rsquo;s own signals and pairs what it draws with recommendations.</dd></div>
+      <div><dt>Study by mind map</dt><dd>Agent templates in the Dotsin app that turn what you&rsquo;re learning into a map you can explore.</dd></div>
+      <div><dt>Flutter, below the widgets</dt><dd>Performance work, and phone data capture that survives dropped networks and an operating system that kills the app.</dd></div>
+      <div><dt>Shortest paths in under 10 microseconds</dt><dd>In-memory indexes over a temporal graph. The same question asked as a database query took between half a second and two.</dd></div>
+      <div><dt>A room full of builders</dt><dd>I ran a nationwide hackathon with hundreds of participants, and interviewed more than 50 of them one to one about voice agents.</dd></div>
+    </dl>
+    <aside class="intel"><h3>With Intel India</h3><div><p>I was the engineer on Dotsin&rsquo;s work with Intel India. I built the six-test benchmark, ran the measurements and led the analysis, and co-wrote the paper that came out of it. Intel gave us access to the hardware. The results and conclusions are ours.</p><p>Intel has since published a partner brief on the Dotsin platform.</p><p><a href="https://www.intel.com/content/www/us/en/content-details/923895/dotsin-adaptive-intelligence-platform-partner-brief.html">Read the brief on intel.com</a></p></div></aside>
+  </div>
+</section>
+
+<section id="lakehouse">
+  <div class="deep lead" data-form="1">
+    <div class="col wide">
+      <h2>Multimodal Decision Lakehouse</h2>
+      <p>An ongoing research project on Databricks. When a decision can be automated, when is it worth paying for another look? And can the automatic yeses be kept under a stated error rate?</p>
+    </div>
+  </div>
+  <div class="sheet chart">
+    <canvas class="isobaths" data-seed="7" aria-hidden="true"></canvas>
+    <p class="notice">Research in progress. Evaluation on public real-world datasets is under way, and the results will go here when they are in, whichever way they point.</p>
+
+    <figure class="fig split" id="fig-voi">
+      <figcaption>
+        <h3>Buy evidence only when it pays</h3>
+        <p>A credit file, a language model&rsquo;s reading of a note, a scan of a document: each costs something. The lakehouse prices the next piece of evidence against what it could save, case by case, and stops when the answer is no.</p>
+        <p>The value peaks where the call is closest. Clear cases need no second look.</p>
+        <label class="slide">Price of the evidence <output id="voi-out">20</output><input type="range" id="voi-price" min="0" max="70" step="1" value="20" aria-describedby="voi-read"></label>
+        <label class="slide">How often it is right <output id="voi-acc-out">80%</output><input type="range" id="voi-acc" min="55" max="99" step="1" value="80" aria-describedby="voi-read"></label>
+        <p id="voi-read" class="big-read" aria-live="polite"></p>
+        <p class="small">This is arithmetic, not a result. It assumes a loan of 1,000 that loses 600 if it goes bad and earns 120 if it is repaid.</p>
+      </figcaption>
+      <div class="plot"></div>
+    </figure>
+
+    <figure class="fig pipe" id="fig-pipe">
+      <figcaption><h3>From raw files to a decision</h3><p>Tables, free text and images travel through one governed pipeline. Select a station to see what happens there.</p></figcaption>
+      <div class="plot scroll-x" role="group" aria-label="Pipeline diagram"></div>
+      <p class="readout" aria-live="polite">Select a station.</p>
+    </figure>
+
+    <div class="fig method"><h3>How the question gets a fair test</h3>
+      <dl>
+        <div><dt>Written down first</dt><dd>The protocol, with what counts as failure, was committed before any model was fitted.</dd></div>
+        <div><dt>Four simple rivals</dt><dd>Buy nothing, buy everything, buy only when unsure, or always buy the same best set. If the clever policy can&rsquo;t beat them on money, it fails.</dd></div>
+        <div><dt>A limit that is certified</dt><dd>The error rate among automatic approvals is checked on cases the policy never saw, using a published method called Learn then Test. Every rival gets the same treatment.</dd></div>
+        <div><dt>30 random splits</dt><dd>Each comparison is repeated on 30 different divisions of the data, so one lucky cut can&rsquo;t carry it.</dd></div>
+        <div><dt>Causes, not just scores</dt><dd>A predictor can look useful because something else drives it. Causal discovery and adjustment run beside the models to catch that.</dd></div>
+        <div><dt>A ledger of every decision</dt><dd>What was bought, what it cost, who decided and why, in one Delta table. A decision can be replayed with or without any piece of evidence.</dd></div>
+      </dl>
+    </div>
+
+    <p class="stack"><b>Built with</b> Delta, Auto Loader, declarative pipelines, Jobs, Unity Catalog, MLflow, Asset Bundles, XGBoost and CatBoost on CUDA, FT-Transformer, a convolutional network for images, Gemini decision and language models, DoWhy.</p>
+  </div>
+</section>
+
+<section id="opensource" class="deep open">
+  <div class="col"><h2>Built in the open</h2><p>Three repositories you can clone, run and argue with.</p></div>
+
+  <article class="repo" id="p-evolver">
+    <div><h3><a href="https://github.com/JoeMukherjee/Meta-Evolver">Meta-Evolver</a></h3>
+    <p>An engine for agents that get better at a benchmark generation after generation, with the model weights left alone. It evolves three things together: memory, prompt and curriculum.</p>
+    <p>The most useful finding: a confident memory can trap an agent. On a rearranged household task, plain retrieval kept re-checking the places its memory named. Dropping the bad memory alone didn&rsquo;t help either. The agent also needed to be told what it hadn&rsquo;t tried.</p><p class="figs"><b>165 tests</b><span>pass with no network, so you can check it on a plane</span></p></div>
+    <figure id="fig-ood"><div class="plot"></div><figcaption>Distinct actions tried in one unseen ALFWorld layout, 50-step budget. One seed per variant, so read it as a demonstration, not a benchmark.</figcaption></figure>
+  </article>
+
+  <article class="repo" id="p-fs">
+    <div><h3><a href="https://github.com/JoeMukherjee/AgentFS">AgentFS</a></h3>
+    <p>A Markdown file system for agents that lives in MongoDB. It offers the tools coding agents already know, such as read, edit, glob and grep, and nothing in it is ever deleted: moves leave a tombstone and restores write a new version.</p>
+    <p>Every commit is a compare-and-swap on the version you read. If another agent got there first, you find out and retry, and nobody&rsquo;s work disappears.</p><p class="figs"><b>0 lost updates</b><span>with 1 to 128 writers on one file. Without the check, 190 of 256 writes vanished.</span></p><p class="figs"><b>160,046 operations</b><span>chosen at random and compared with a real disk and ripgrep. No mismatches. 31 attempts to break out of a workspace were blocked. This came from a larger test rig than the one in the public repository.</span></p></div>
+    <figure id="fig-cas"><div class="plot"></div><figcaption><button id="cas-go">Race eight writers</button> <span id="cas-read" aria-live="polite">Illustration of the commit rule. Each writer adds one line to the same file.</span></figcaption></figure>
+  </article>
+
+  <article class="repo" id="p-qra">
+    <div><h3><a href="https://github.com/JoeMukherjee/quick-response-agent">Quick Response Agent</a></h3>
+    <p>A support agent that pairs a decision model with language models. The decision model answers about 28 narrow yes-or-no questions on each ticket, a truth table in code makes the call, and a language model writes only the replies that are allowed.</p>
+    <p>The split is designed to cut cost and raise throughput and concurrency. The decision model reads most of the tokens for about a quarter of the bill, and tickets run in parallel workers that share one rate limit.</p><p class="figs"><b>$0.054 per 100 tickets</b><span>average of four live runs. The recommended decision model cost about 30% less than the Gemini one, at equal accuracy.</span></p><p class="figs"><b>30 tickets in 38.5 s</b><span>the final run, all sent. Four runs averaged 42.9 s.</span></p><p class="figs"><b>66 of 66 correct</b><span>ten labels came with the task and I wrote the other 56, so read it as &ldquo;does what I specified&rdquo;</span></p></div>
+    <figure id="fig-truth"><div class="plot"></div><figcaption>Flip an answer and watch the rule that fires. A simplified version of the real table.</figcaption></figure>
+  </article>
+</section>
+
+<section id="harness">
+  <div class="deep lead" data-form="2" data-side="1"><div class="col wide"><h2>How to build an AI harness</h2><p>Working rules from my research notes, in the order I would apply them. Each links to the papers and code behind it.</p></div></div>
+  <div class="sheet pilot">
+    <canvas class="isobaths" data-seed="23" data-tone="buff" aria-hidden="true"></canvas>
+    <figure class="fig loops" id="fig-loops">
+      <figcaption><h3>Two loops, kept apart</h3><p>The inner loop does the task. The outer loop changes the harness. Most trouble in self-improving agents starts when something leaks from one to the other.</p>
+      <p class="readout" aria-live="polite">Running.</p><p><button id="loops-toggle" aria-pressed="false">Pause the loops</button></p></figcaption>
+      <div class="plot"></div>
+    </figure>
+
+    <div class="guide">
+      <section class="part"><h3>Know what you are building</h3>
+        <div class="rule"><h4>Treat the agent as a model plus a scaffold</h4><p>Write it down as two parts: weights you probably can&rsquo;t change, and everything else. Prompts, memory, tool interfaces, routing and checks are all scaffold, and all of it can be versioned, tested and rolled back. If you can&rsquo;t say which part a change touched, you can&rsquo;t say what fixed the bug.</p><p class="src" data-refs="2607.13104,2603.28052"></p></div>
+        <div class="rule"><h4>Give the work loop and the improvement loop separate state</h4><p>The run that fixes a ticket should know nothing about the experiment comparing two prompts. Keep them as separate graphs with separate state. You can then pause, replay or discard an experiment without touching live sessions.</p><p class="src" data-refs="2609.20519,2603.28052"></p></div>
+        <div class="rule"><h4>Engineer the environment too</h4><p>Permissions, artifacts, budgets and the points where a person can step in shape behaviour as much as the prompt does. EurekAgent treats those four as the main design surface. EnvHarness goes further and wraps a static environment so it targets the agent&rsquo;s weak spots while keeping the original verifier.</p><p class="src" data-refs="2606.13662,2608.19880,2606.12191"></p></div>
+      </section>
+
+      <section class="part"><h3>Put the rules where they bind</h3>
+        <div class="rule"><h4>A rule in a Markdown file is a hope</h4><p>I read through an open loop-engineering kit and found daily budgets and &ldquo;max three attempts&rdquo; written in files that no code ever read. Its checker confirmed only that the files existed. If a limit matters, enforce it in the code path that spends the money.</p><p class="src" data-refs="cobusgreyling/loop-engineering"></p></div>
+        <div class="rule"><h4>Earn autonomy in stages</h4><p>Start with an agent that only reports. Let it propose fixes a person approves. Run it unattended last, once it has a schedule, durable state outside the chat, an isolated worktree per attempt, and a separate checker that did not write the work.</p><p class="src" data-refs="cobusgreyling/loop-engineering,anthropics/cwc-long-running-agents"></p></div>
+      </section>
+
+      <section class="part"><h3>Spend context like money</h3>
+        <div class="rule"><h4>Find out where the tokens go before you optimise</h4><p>One Meta-Evolver run cost me about 795,000 tokens. Two causes: in a minimal tool call, 55 of 84 output tokens were hidden reasoning nobody had configured, and every step resent the full history, so cost grew roughly with the square of the step count. Setting the thinking level brought that call down to 19 to 29 output tokens.</p></div>
+        <div class="rule"><h4>Trim history without orphaning a tool result</h4><p>Cap what the model sees, keep the message that set the task, and never cut between a tool call and its result. Keep the full trace elsewhere for scoring. Only the view sent to the model should shrink.</p><p class="src" data-refs="2609.20519"></p></div>
+        <div class="rule"><h4>Swap raw logs for receipts</h4><p>Let a cheap reader compress a long log into a short, checkable excerpt with a handle back to the original. SoL-Pi combines this with compaction and fused actions, and reports 44.7 to 49.0% less token traffic at comparable performance on its 51-task evaluation.</p><p class="src" data-refs="2609.20519,2603.13017,2601.02553"></p></div>
+      </section>
+
+      <section class="part"><h3>Make memory earn its place</h3>
+        <div class="rule"><h4>Credit memories by outcome</h4><p>Track how often each memory was in the prompt when things went well or badly. A Beta posterior starts at 0.5, so an untested memory is neither trusted nor thrown out. Below a threshold (I use 0.35) it leaves the working set.</p><p class="src" data-refs="2512.13564,2604.15877"></p></div>
+        <div class="rule wide-rule"><h4>Then fix what plain counting gets wrong</h4><p>Raw counts have two traps. A long-trusted memory that goes stale takes far too long to fall, and a specialist memory used in the wrong domain gets deleted for good. Discount old evidence, score by context, and archive instead of deleting. Try it:</p>
+          <figure id="fig-beta"><div class="controls"><label class="slide">Past successes <output>100</output><input type="range" min="0" max="150" value="100" data-k="s"></label><label class="slide">Past failures <output>10</output><input type="range" min="0" max="50" value="10" data-k="f"></label><label class="slide">Discount per use <output>0.97</output><input type="range" min="0.9" max="1" step="0.005" value="0.97" data-k="g"></label></div><div class="plot"></div><figcaption class="readout" aria-live="polite"></figcaption></figure></div>
+        <div class="rule"><h4>Never ask the model which fact is newer</h4><p>Similarity can&rsquo;t tell a contradiction from a repeat. In one study, plain retrieval served superseded facts 15 to 40% of the time when forced to answer, and a deterministic rule that retires the old value took that close to zero. Store timestamps and let code pick.</p><p class="src" data-refs="2606.26511,2606.01435,2606.06240,2606.15903"></p></div>
+        <div class="rule"><h4>Don&rsquo;t let an agent grade its own lesson</h4><p>Reflection will happily store an error as advice. Have different agents attempt the task, let a third compare the attempts, and keep only lessons the others approve. EDV reports its self-confirmation rate falling from 11.0% to 5.0% on an annotated subset.</p><p class="src" data-refs="2606.24428"></p></div>
+      </section>
+
+      <section class="part"><h3>Improve without fooling yourself</h3>
+        <div class="rule"><h4>Held-out results are a gate, never a hint</h4><p>The optimiser may learn from training runs. From the held-out set it gets one bit: adopted or rejected. Send the failure traces back and you no longer have a held-out set.</p><p class="src" data-refs="2609.20519,2609.15779"></p></div>
+        <div class="rule"><h4>Ask for a gain bigger than the noise</h4><p>Run the unchanged baseline several times and measure how much it wobbles. Reject wins inside that band, cap how many edits one candidate may bundle, screen for benchmark-specific tricks before paying for an evaluation, and make extra tokens justify themselves. RRSI does all four.</p><p class="src" data-refs="2609.24972,google-research/rrsi"></p></div>
+        <div class="rule"><h4>Make every edit a prediction you can revert</h4><p>Before testing a change, record what it should improve. Afterwards, check. Give each candidate its own git worktree, so the current harness is always a real commit and the history is honest.</p><p class="src" data-refs="2604.25850,2609.24972,2606.09498"></p></div>
+        <div class="rule"><h4>Expect the prompt to forget</h4><p>Prompt optimisation adapts fast and forgets fast, because each rewrite squeezes out older advice. Keep fixed rules in a block the optimiser can&rsquo;t edit, route task advice in as modules, and replay old tasks before accepting a new prompt.</p><p class="src" data-refs="2607.07847,2605.28705,2507.19457"></p></div>
+        <div class="rule"><h4>Before blaming the prompt, check the weather</h4><p>APIs slow down, schemas change, rate limits bite. If the environment shifted, a new prompt fixes nothing and may make things worse. Look for a change in regime first. Watch long multi-agent runs for slow drift as a separate problem.</p><p class="src" data-refs="2311.01412,2601.04170"></p></div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="deep papers">
+  <div class="col wide"><h2>Research</h2></div>
+  <ol>
+    <li><p class="when">arXiv, June 2026</p><h3><a href="https://arxiv.org/abs/2606.09672">Correlation Is Not Enough: Embedding Human Metadata for Individual Causal Discovery</a></h3><p>Two things can be tied by cause and share no vocabulary, like &ldquo;slept four hours&rdquo; and a high cortisol reading. Off-the-shelf biomedical encoders judge by association instead: averaged over three of them, &ldquo;cortisol&rdquo; scored 0.83 against &ldquo;stock market&rdquo;, which share no mechanism. We retrained on 72,034 text triplets, then on about 3,500 more taken from knowledge-graph links.</p><p class="figs"><b>72.7% <i>to</i> 93.0%</b><span>best F1 at telling related from unrelated pairs with one threshold. The benchmark leans biomedical.</span></p><p class="figs"><b>0.533 <i>to</i> 0.341</b><span>similarity between unrelated domains, first training pass to second. Lower is better.</span></p><p>I built the benchmark suite, ran all the measurements and led the analysis.</p><p class="by">Suraj Biswas, Saurav Gupta, Pritam Mukherjee</p></li>
+    <li><p class="when">arXiv, May 2026</p><h3><a href="https://arxiv.org/abs/2605.27580">You Are in Control of Your State: Why Human Outcomes Are Controllable Through Causal State Intervention</a></h3><p>Why does the same person respond differently to the same event? We argue the answer is a changing internal state, set out seven testable predictions, and list six things a system would need in order to act on them. It is a position paper, so it argues and does not measure.</p><p class="by">Suraj Biswas, Saurav Gupta, Pritam Mukherjee</p></li>
+    <li><p class="when">IJCSE 11(1), 56&ndash;61, November 2023</p><h3>CNN-Based Brain Tumour Classification</h3><p>Two convolutional networks: one finds a tumour in an MRI scan, the other classifies it by anatomical position.</p></li>
+  </ol>
+</section>
+
+<section id="library" class="library">
+  <div class="deep lead" data-form="3" data-side="1"><div class="col wide"><h2>References I learned from</h2><p>198 public papers, repositories and datasets I referred to while learning, researching and building. They are other people&rsquo;s work, and the credit is theirs. Search them, filter them, or pull the graph around.</p></div></div>
+  <div class="lib">
+    <div class="lib-tools">
+      <label class="find">Search <input type="search" id="q" placeholder="memory, causal, 2609" autocomplete="off"></label>
+      <div class="chips" role="group" aria-label="Topics"></div>
+      <div class="chips kinds" role="group" aria-label="Type"></div>
+      <a class="folder" href="https://github.com/JoeMukherjee/JoeMukherjee.github.io/tree/main/references">As a folder</a><p id="lib-count" aria-live="polite">198 references</p>
+    </div>
+    <div class="lib-graph"><canvas id="graph" role="img" aria-label="Force-directed graph of the references, grouped by topic. The list next to it holds the same content."></canvas>
+      <div class="zoom"><button data-z="1.5" aria-label="Zoom in">+</button><button data-z="0.67" aria-label="Zoom out">&minus;</button><button data-z="0" aria-label="Reset view">Reset</button></div></div>
+    <div class="lib-side"><div class="card" id="card" aria-live="polite" hidden></div><div class="lib-list" tabindex="0" role="region" aria-label="Reference list"><ul id="refs">
+<li class="g-harness" data-id="2604.25850"><a href="https://arxiv.org/abs/2604.25850">Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses</a><span>Paper, Jiahang Lin et al., 2026</span></li>
+<li class="g-harness" data-id="2605.26086"><a href="https://arxiv.org/abs/2605.26086">Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User&#x27;s Digital World</a><span>Paper, Yusong Lin et al., 2026</span></li>
+<li class="g-harness" data-id="2606.05922"><a href="https://arxiv.org/abs/2606.05922">Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference</a><span>Paper, Wenbo Pan et al., 2026</span></li>
+<li class="g-harness" data-id="2605.30322"><a href="https://arxiv.org/abs/2605.30322">Gram: Assessing sabotage propensities via automated alignment auditing</a><span>Paper, David Lindner et al., 2026</span></li>
+<li class="g-harness" data-id="2606.01779"><a href="https://arxiv.org/abs/2606.01779">HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems</a><span>Paper, Mingju Chen et al., 2026</span></li>
+<li class="g-harness" data-id="2609.40169"><a href="https://arxiv.org/abs/2609.40169">Learning from Research: Toward Lifelong Agent Harness Evolution</a><span>Paper, Jingbo Yang et al., 2026</span></li>
+<li class="g-harness" data-id="2603.28052"><a href="https://arxiv.org/abs/2603.28052">Meta-Harness: End-to-End Optimization of Model Harnesses</a><span>Paper, Yoonho Lee et al., 2026</span></li>
+<li class="g-harness" data-id="2610.12668"><a href="https://arxiv.org/abs/2610.12668">Recurrent Harness for Agentic Continual Learning</a><span>Paper, Yuxin Xiao et al., 2026</span></li>
+<li class="g-harness" data-id="2609.24972"><a href="https://arxiv.org/abs/2609.24972">RRSI: Regularized Recursive Self-Improvement of Agent Harnesses</a><span>Paper, Peng Xia et al., 2026</span></li>
+<li class="g-harness" data-id="2606.09498"><a href="https://arxiv.org/abs/2606.09498">Self-Harness: Harnesses That Improve Themselves</a><span>Paper, Hangfan Zhang et al., 2026</span></li>
+<li class="g-harness" data-id="2609.20519"><a href="https://arxiv.org/abs/2609.20519">SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness</a><span>Paper, Haozhe Liu et al., 2026</span></li>
+<li class="g-harness" data-id="2609.15983"><a href="https://arxiv.org/abs/2609.15983">Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science</a><span>Paper, Honghao Lin et al., 2026</span></li>
+<li class="g-harness" data-id="SalesforceAIResearch/agentforce-adlc"><a href="https://github.com/SalesforceAIResearch/agentforce-adlc">agentforce-adlc</a><span>Repository, SalesforceAIResearch</span><span>Agent Development Life Cycle — Build, deploy, test, and optimize Agentforce agents using Claude Code skills and Agent Script DSL.</span></li>
+<li class="g-harness" data-id="china-qijizhifeng/agentic-harness-engineering"><a href="https://github.com/china-qijizhifeng/agentic-harness-engineering">agentic-harness-engineering</a><span>Repository, china-qijizhifeng</span><span>Official AHE code — Agentic Harness Engineering: observability-driven automatic evolution of coding-agent harnesses (concurrent w/ meta-harness). NexAU-AHE reaches…</span></li>
+<li class="g-harness" data-id="google/ax"><a href="https://github.com/google/ax">ax</a><span>Repository, google</span><span>Agent Executor (AX) is Google&#x27;s open agentic orchestration runtime</span></li>
+<li class="g-harness" data-id="browser-use/browser-harness"><a href="https://github.com/browser-use/browser-harness">browser-harness</a><span>Repository, browser-use</span><span>Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.</span></li>
+<li class="g-harness" data-id="LiberCoders/Claw-Anything"><a href="https://github.com/LiberCoders/Claw-Anything">Claw-Anything</a><span>Repository, LiberCoders</span><span>official implementation of &quot;Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to the User&#x27;s Digital World&quot;</span></li>
+<li class="g-harness" data-id="anthropics/cwc-long-running-agents"><a href="https://github.com/anthropics/cwc-long-running-agents">cwc-long-running-agents</a><span>Repository, anthropics</span></li>
+<li class="g-harness" data-id="deepseek-ai/dsh-superagent-prototype"><a href="https://github.com/deepseek-ai/dsh-superagent-prototype">dsh-superagent-prototype</a><span>Repository, deepseek-ai</span><span>Towards a More Autonomous Agent System</span></li>
+<li class="g-harness" data-id="xai-org/grok-build"><a href="https://github.com/xai-org/grok-build">grok-build</a><span>Repository, xai-org</span><span>SpaceXAI&#x27;s coding agent harness and TUI. Fullscreen, mouse interactive, extensible.</span></li>
+<li class="g-harness" data-id="harbor-framework/harbor"><a href="https://github.com/harbor-framework/harbor">harbor</a><span>Repository, harbor-framework</span><span>Framework for evaluating and improving agents</span></li>
+<li class="g-harness" data-id="google-research/harness2"><a href="https://github.com/google-research/harness2">harness2</a><span>Repository, google-research</span></li>
+<li class="g-harness" data-id="mingju-c/HarnessForge"><a href="https://github.com/mingju-c/HarnessForge">HarnessForge</a><span>Repository, mingju-c</span><span>[EMNLP&#x27;26 Oral] HarnessForge</span></li>
+<li class="g-harness" data-id="NousResearch/hermes-agent"><a href="https://github.com/NousResearch/hermes-agent">hermes-agent</a><span>Repository, NousResearch</span><span>The agent that grows with you</span></li>
+<li class="g-harness" data-id="howdymary/hermes-agent-metaharness"><a href="https://github.com/howdymary/hermes-agent-metaharness">hermes-agent-metaharness</a><span>Repository, howdymary</span><span>An implementation of a Meta Harness for Hermes.</span></li>
+<li class="g-harness" data-id="nesquena/hermes-webui"><a href="https://github.com/nesquena/hermes-webui">hermes-webui</a><span>Repository, nesquena</span><span>Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!</span></li>
+<li class="g-harness" data-id="amosblomqvist/learnharness"><a href="https://github.com/amosblomqvist/learnharness">learnharness</a><span>Repository, amosblomqvist</span><span>Agent harness for learning difficult things.</span></li>
+<li class="g-harness" data-id="cobusgreyling/loop-engineering"><a href="https://github.com/cobusgreyling/loop-engineering">loop-engineering</a><span>Repository, cobusgreyling</span><span>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and…</span></li>
+<li class="g-harness" data-id="stanford-iris-lab/meta-harness"><a href="https://github.com/stanford-iris-lab/meta-harness">meta-harness</a><span>Repository, stanford-iris-lab</span><span>Official code for Meta-Harness (2603.28052)</span></li>
+<li class="g-harness" data-id="stanford-iris-lab/meta-harness-tbench2-artifact"><a href="https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact">meta-harness-tbench2-artifact</a><span>Repository, stanford-iris-lab</span><span>Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6)</span></li>
+<li class="g-harness" data-id="openclaw/openclaw"><a href="https://github.com/openclaw/openclaw">openclaw</a><span>Repository, openclaw</span><span>The AI that really does things. Any OS. Any Platform. The lobster way.</span></li>
+<li class="g-harness" data-id="HKUDS/OpenHarness"><a href="https://github.com/HKUDS/OpenHarness">OpenHarness</a><span>Repository, HKUDS</span><span>&quot;OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!&quot;</span></li>
+<li class="g-harness" data-id="wbopan/retro-harness"><a href="https://github.com/wbopan/retro-harness">retro-harness</a><span>Repository, wbopan</span><span>RHO: Evolving Agents in the Dark — Retrospective Harness Optimization via Self-Preference. Improving LLM agents from unlabeled past trajectories (arXiv:2606.05922).</span></li>
+<li class="g-harness" data-id="google-research/rrsi"><a href="https://github.com/google-research/rrsi">rrsi</a><span>Repository, google-research</span></li>
+<li class="g-harness" data-id="swarmclawai/swarmclaw"><a href="https://github.com/swarmclawai/swarmclaw">swarmclaw</a><span>Repository, swarmclawai</span><span>Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegation, and 23+ LLM providers…</span></li>
+<li class="g-harness" data-id="truefoundry/trueforge"><a href="https://github.com/truefoundry/trueforge">trueforge</a><span>Repository, truefoundry</span><span>The open-source agent harness - the runtime layer that turns an LLM into a working agent.</span></li>
+<li class="g-harness" data-id="zai-org/ZCode"><a href="https://github.com/zai-org/ZCode">ZCode</a><span>Repository, zai-org</span><span>Z.ai&#x27;s coding agent harness. Powerful, intelligent, extensible.</span></li>
+<li class="g-self" data-id="2601.04170"><a href="https://arxiv.org/abs/2601.04170">Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions</a><span>Paper, Abhishek Rath, 2026</span></li>
+<li class="g-self" data-id="2610.08902"><a href="https://arxiv.org/abs/2610.08902">Agent Plasticity: Measuring Self-Improvement Through Experience</a><span>Paper, Harman Singh et al., 2026</span></li>
+<li class="g-self" data-id="2606.24428"><a href="https://arxiv.org/abs/2606.24428">Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning</a><span>Paper, Shiding Zhu et al., 2026</span></li>
+<li class="g-self" data-id="2505.22954"><a href="https://arxiv.org/abs/2505.22954">Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents</a><span>Paper, Jenny Zhang et al., 2025</span></li>
+<li class="g-self" data-id="2609.14858"><a href="https://arxiv.org/abs/2609.14858">Dream-RSI: Recursive Self-Improvement through Evolving Worlds</a><span>Paper, Tong Zheng et al., 2026</span></li>
+<li class="g-self" data-id="2610.13025"><a href="https://arxiv.org/abs/2610.13025">Evo²: Evolving the Evolver through Weight-Harness Co-Evolution</a><span>Paper, Chejian Xu et al., 2026</span></li>
+<li class="g-self" data-id="2606.12683"><a href="https://arxiv.org/abs/2606.12683">From AGI to ASI</a><span>Paper, Tim Genewein et al., 2026</span></li>
+<li class="g-self" data-id="2507.19457"><a href="https://arxiv.org/abs/2507.19457">GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</a><span>Paper, Lakshya A Agrawal et al., 2025</span></li>
+<li class="g-self" data-id="2607.01120"><a href="https://arxiv.org/abs/2607.01120">Next-Generation Agentic Reinforcement Learning Systems Enable Self-Evolving Agents</a><span>Paper, Ran Yan et al., 2026</span></li>
+<li class="g-self" data-id="2607.13104"><a href="https://arxiv.org/abs/2607.13104">Self-Improvements in Modern Agentic Systems: A Survey</a><span>Paper, Zhe Ren et al., 2026</span></li>
+<li class="g-self" data-id="2610.08077"><a href="https://arxiv.org/abs/2610.08077">Self-Retrospection Distillation: Turning Post-hoc Experiences into Prior Foresight</a><span>Paper, Haoxiang Zhang et al., 2026</span></li>
+<li class="g-self" data-id="2609.37968"><a href="https://arxiv.org/abs/2609.37968">SelfSearch: Reward-Free Search for Self-Improving Agents</a><span>Paper, Jungwoo Yang et al., 2026</span></li>
+<li class="g-self" data-id="2605.27276"><a href="https://arxiv.org/abs/2605.27276">SIA: Self Improving AI with Harness &amp; Weight Updates</a><span>Paper, Prannay Hebbar et al., 2026</span></li>
+<li class="g-self" data-id="2504.08066"><a href="https://arxiv.org/abs/2504.08066">The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search</a><span>Paper, Yutaro Yamada et al., 2025</span></li>
+<li class="g-self" data-id="2609.11873"><a href="https://arxiv.org/abs/2609.11873">The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement</a><span>Paper, Yi Duan et al., 2026</span></li>
+<li class="g-self" data-id="2605.28705"><a href="https://arxiv.org/abs/2605.28705">Understanding Generalization and Forgetting in In-Context Continual Learning</a><span>Paper, Guangyu Li et al., 2026</span></li>
+<li class="g-self" data-id="2607.07847"><a href="https://arxiv.org/abs/2607.07847">When Does Continual Learning Require Learning</a><span>Paper, Anne Harrington et al., 2026</span></li>
+<li class="g-self" data-id="SakanaAI/AI-Scientist-ICLR2025-Workshop-Experiment"><a href="https://github.com/SakanaAI/AI-Scientist-ICLR2025-Workshop-Experiment">AI-Scientist-ICLR2025-Workshop-Experiment</a><span>Repository, SakanaAI</span></li>
+<li class="g-self" data-id="SakanaAI/AI-Scientist-v2"><a href="https://github.com/SakanaAI/AI-Scientist-v2">AI-Scientist-v2</a><span>Repository, SakanaAI</span><span>The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search</span></li>
+<li class="g-self" data-id="areal-project/AReaL"><a href="https://github.com/areal-project/AReaL">AReaL</a><span>Repository, areal-project</span><span>The RL Bridge for LLM-based Agent Applications. Made Simple &amp; Flexible.</span></li>
+<li class="g-self" data-id="imbue-ai/darwinian_evolver"><a href="https://github.com/imbue-ai/darwinian_evolver">darwinian_evolver</a><span>Repository, imbue-ai</span><span>Framework for evolving code and prompts inspired by Darwinian evolution</span></li>
+<li class="g-self" data-id="jennyzzt/dgm"><a href="https://github.com/jennyzzt/dgm">dgm</a><span>Repository, jennyzzt</span><span>Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents</span></li>
+<li class="g-self" data-id="stanfordnlp/dspy"><a href="https://github.com/stanfordnlp/dspy">dspy</a><span>Repository, stanfordnlp</span><span>DSPy: The framework for programming—not prompting—language models</span></li>
+<li class="g-self" data-id="Zhouyaner/EviSkill"><a href="https://github.com/Zhouyaner/EviSkill">EviSkill</a><span>Repository, Zhouyaner</span></li>
+<li class="g-self" data-id="RUC-NLPIR/FlashRSI"><a href="https://github.com/RUC-NLPIR/FlashRSI">FlashRSI</a><span>Repository, RUC-NLPIR</span><span>A Unified Framework for Efficient RSI Research</span></li>
+<li class="g-self" data-id="gepa-ai/gepa"><a href="https://github.com/gepa-ai/gepa">gepa</a><span>Repository, gepa-ai</span><span>Optimize prompts, code, and more with AI-powered Reflective Optimization</span></li>
+<li class="g-self" data-id="qiancheng-apodex/MetaSkill-AI4AI"><a href="https://github.com/qiancheng-apodex/MetaSkill-AI4AI">MetaSkill-AI4AI</a><span>Repository, qiancheng-apodex</span></li>
+<li class="g-self" data-id="algorithmicsuperintelligence/openevolve"><a href="https://github.com/algorithmicsuperintelligence/openevolve">openevolve</a><span>Repository, algorithmicsuperintelligence</span><span>Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score</span></li>
+<li class="g-self" data-id="open-tinker/OpenTinker"><a href="https://github.com/open-tinker/OpenTinker">OpenTinker</a><span>Repository, open-tinker</span><span>OpenTinker is an RL-as-a-Service infrastructure for foundation models</span></li>
+<li class="g-self" data-id="Q00/ouroboros"><a href="https://github.com/Q00/ouroboros">ouroboros</a><span>Repository, Q00</span><span>Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code…</span></li>
+<li class="g-self" data-id="hexo-ai/sia"><a href="https://github.com/hexo-ai/sia">sia</a><span>Repository, hexo-ai</span><span>SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.</span></li>
+<li class="g-self" data-id="SalesforceAIResearch/SRD"><a href="https://github.com/SalesforceAIResearch/SRD">SRD</a><span>Repository, SalesforceAIResearch</span></li>
+<li class="g-memory" data-id="2607.02303"><a href="https://arxiv.org/abs/2607.02303">A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets</a><span>Paper, Wanyun Cui, 2026</span></li>
+<li class="g-memory" data-id="2607.01935"><a href="https://arxiv.org/abs/2607.01935">A-TMA: Decoupling State-Aware Memory Failures in Long-Term Agent Memory</a><span>Paper, Zitong Shi et al., 2026</span></li>
+<li class="g-memory" data-id="2605.20616"><a href="https://arxiv.org/abs/2605.20616">Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents</a><span>Paper, Chongrui Ye et al., 2026</span></li>
+<li class="g-memory" data-id="2606.15903"><a href="https://arxiv.org/abs/2606.15903">Control-Plane Placement Shapes Forgetting: An Architectural Study of Agent Memory Across Thirteen System Configurations</a><span>Paper, Dongxu Yang, 2026</span></li>
+<li class="g-memory" data-id="2609.22086"><a href="https://arxiv.org/abs/2609.22086">Designer-RSI: Evolving Procedural Memory from User Traffic for Graphic Design Agent</a><span>Paper, Hongyang Du et al., 2026</span></li>
+<li class="g-memory" data-id="2604.15877"><a href="https://arxiv.org/abs/2604.15877">Experience Compression Spectrum: Unifying Memory, Skills, and Rules in LLM Agents</a><span>Paper, Xing Zhang et al., 2026</span></li>
+<li class="g-memory" data-id="2601.16621"><a href="https://arxiv.org/abs/2601.16621">How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants</a><span>Paper, Xueyang Feng et al., 2026</span></li>
+<li class="g-memory" data-id="2509.25911"><a href="https://arxiv.org/abs/2509.25911">Mem-α: Learning Memory Construction via Reinforcement Learning</a><span>Paper, Yu Wang et al., 2025</span></li>
+<li class="g-memory" data-id="2602.03315"><a href="https://arxiv.org/abs/2602.03315">Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity</a><span>Paper, Menglin Xia et al., 2026</span></li>
+<li class="g-memory" data-id="2512.13564"><a href="https://arxiv.org/abs/2512.13564">Memory in the Age of AI Agents</a><span>Paper, Yuyang Hu et al., 2025</span></li>
+<li class="g-memory" data-id="2508.06433"><a href="https://arxiv.org/abs/2508.06433">Memp: Exploring Agent Procedural Memory</a><span>Paper, Runnan Fang et al., 2025</span></li>
+<li class="g-memory" data-id="2511.02805"><a href="https://arxiv.org/abs/2511.02805">MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End Reinforcement Learning</a><span>Paper, Qianhao Yuan et al., 2025</span></li>
+<li class="g-memory" data-id="2606.01435"><a href="https://arxiv.org/abs/2606.01435">Reliable Post-Retrieval Assembly for Agent Memory: Separating Evidence Extraction from Policy Execution</a><span>Paper, Vikas Reddy and Sumanth Reddy Challaram, 2026</span></li>
+<li class="g-memory" data-id="2512.10696"><a href="https://arxiv.org/abs/2512.10696">Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution</a><span>Paper, Zouying Cao et al., 2025</span></li>
+<li class="g-memory" data-id="2510.16392"><a href="https://arxiv.org/abs/2510.16392">RGMem: Renormalization Group-inspired Memory Evolution for Language Agents</a><span>Paper, Ao Tian et al., 2025</span></li>
+<li class="g-memory" data-id="2601.02553"><a href="https://arxiv.org/abs/2601.02553">SimpleMem: Efficient Lifelong Memory for LLM Agents</a><span>Paper, Jiaqi Liu et al., 2026</span></li>
+<li class="g-memory" data-id="2603.13017"><a href="https://arxiv.org/abs/2603.13017">Structured Distillation for Personalized Agent Memory: 11x Token Reduction with Retrieval Preservation</a><span>Paper, Sydney Lewis, 2026</span></li>
+<li class="g-memory" data-id="2606.26511"><a href="https://arxiv.org/abs/2606.26511">Temporal Validity in Retrieval Memory: Eliminating Stale-Fact Errors for AI Agents over Evolving Knowledge</a><span>Paper, Neeraj Yadav, 2026</span></li>
+<li class="g-memory" data-id="2606.06240"><a href="https://arxiv.org/abs/2606.06240">TOKI: A Bitemporal Operator Algebra for Contradiction Resolution in LLM-Agent Persistent Memory</a><span>Paper, Ziming Wang, 2026</span></li>
+<li class="g-memory" data-id="2510.06664"><a href="https://arxiv.org/abs/2510.06664">ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory</a><span>Paper, Yunzhong Xiao et al., 2025</span></li>
+<li class="g-memory" data-id="2602.22680"><a href="https://arxiv.org/abs/2602.22680">Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions</a><span>Paper, Yue Xu et al., 2026</span></li>
+<li class="g-memory" data-id="2603.04191"><a href="https://arxiv.org/abs/2603.04191">Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions</a><span>Paper, Qianyun Guo et al., 2026</span></li>
+<li class="g-memory" data-id="Shichun-Liu/Agent-Memory-Paper-List"><a href="https://github.com/Shichun-Liu/Agent-Memory-Paper-List">Agent-Memory-Paper-List</a><span>Repository, Shichun-Liu</span><span>The paper list of &quot;Memory in the Age of AI Agents: A Survey&quot;</span></li>
+<li class="g-memory" data-id="NirDiamant/Agent_Memory_Techniques"><a href="https://github.com/NirDiamant/Agent_Memory_Techniques">Agent_Memory_Techniques</a><span>Repository, NirDiamant</span><span>Agent memory for LLMs: 30 runnable Jupyter notebooks covering conversation buffers, vector stores, knowledge graphs, episodic and semantic memory, MemGPT, Mem0, Letta…</span></li>
+<li class="g-memory" data-id="IAAR-Shanghai/Awesome-AI-Memory"><a href="https://github.com/IAAR-Shanghai/Awesome-AI-Memory">Awesome-AI-Memory</a><span>Repository, IAAR-Shanghai</span><span>Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-native system…</span></li>
+<li class="g-memory" data-id="AgriciDaniel/claude-obsidian"><a href="https://github.com/AgriciDaniel/claude-obsidian">claude-obsidian</a><span>Repository, AgriciDaniel</span><span>Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown…</span></li>
+<li class="g-memory" data-id="XMUDeepLIT/EvoMemState"><a href="https://github.com/XMUDeepLIT/EvoMemState">EvoMemState</a><span>Repository, XMUDeepLIT</span><span>Code for &quot;EvoMemState: Evolving Memory State for Personal Agents&quot;</span></li>
+<li class="g-memory" data-id="wangyu-ustc/Mem-alpha"><a href="https://github.com/wangyu-ustc/Mem-alpha">Mem-alpha</a><span>Repository, wangyu-ustc</span><span>The official implementation of the paper &quot;Mem-α: Learning Memory Construction via Reinforcement Learning&quot;</span></li>
+<li class="g-memory" data-id="MIT-MI/MEM1"><a href="https://github.com/MIT-MI/MEM1">MEM1</a><span>Repository, MIT-MI</span><span>MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents. Accepted at ICLR 2026; Best Paper Award at the NeurIPS 2025 MTI-LLM Workshop.</span></li>
+<li class="g-memory" data-id="DEEP-JLU/MemAdapter"><a href="https://github.com/DEEP-JLU/MemAdapter">MemAdapter</a><span>Repository, DEEP-JLU</span><span>MemAdapter: Counterfactual Adaptation Against Memory-induced Sycophancy</span></li>
+<li class="g-memory" data-id="BytedTsinghua-SIA/MemAgent"><a href="https://github.com/BytedTsinghua-SIA/MemAgent">MemAgent</a><span>Repository, BytedTsinghua-SIA</span><span>A MemAgent framework that can be extrapolated to 3.5M, along with a training framework for RL training of any agent workflow.</span></li>
+<li class="g-memory" data-id="microsoft/Memora"><a href="https://github.com/microsoft/Memora">Memora</a><span>Repository, microsoft</span><span>Official code for the paper &quot;Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity&quot;</span></li>
+<li class="g-memory" data-id="snap-stanford/memorilla"><a href="https://github.com/snap-stanford/memorilla">memorilla</a><span>Repository, snap-stanford</span><span>Memorilla: Latent Semantic Memory for LLMs</span></li>
+<li class="g-memory" data-id="zjunlp/MemP"><a href="https://github.com/zjunlp/MemP">MemP</a><span>Repository, zjunlp</span><span>[ACL 2026] MemP: Exploring Agent Procedural Memory</span></li>
+<li class="g-memory" data-id="MemPalace/mempalace"><a href="https://github.com/MemPalace/mempalace">mempalace</a><span>Repository, MemPalace</span><span>The best-benchmarked open-source AI memory system. And it&#x27;s free.</span></li>
+<li class="g-memory" data-id="icip-cas/MemSearcher"><a href="https://github.com/icip-cas/MemSearcher">MemSearcher</a><span>Repository, icip-cas</span><span>MemSearcher is a search agent that keeps a compact, iteratively-updated memory instead of the full interaction history, trained end-to-end with multi-context GRPO.</span></li>
+<li class="g-memory" data-id="agentscope-ai/ReMe"><a href="https://github.com/agentscope-ai/ReMe">ReMe</a><span>Repository, agentscope-ai</span><span>ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.</span></li>
+<li class="g-memory" data-id="NicoBleh/secure-llm-wiki"><a href="https://github.com/NicoBleh/secure-llm-wiki">secure-llm-wiki</a><span>Repository, NicoBleh</span><span>A persistent LLM-maintained wiki hardened against indirect prompt injection</span></li>
+<li class="g-memory" data-id="aiming-lab/SimpleMem"><a href="https://github.com/aiming-lab/SimpleMem">SimpleMem</a><span>Repository, aiming-lab</span><span>[ICML&#x27;26] SimpleMem: Efficient Lifelong Memory for LLM Agents — Text &amp; Multimodal</span></li>
+<li class="g-memory" data-id="LeoYeAI/talewell"><a href="https://github.com/LeoYeAI/talewell">talewell</a><span>Repository, LeoYeAI</span><span>Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).</span></li>
+<li class="g-memory" data-id="TencentCloud/TencentDB-Agent-Memory"><a href="https://github.com/TencentCloud/TencentDB-Agent-Memory">TencentDB-Agent-Memory</a><span>Repository, TencentCloud</span><span>TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki…</span></li>
+<li class="g-retrieval" data-id="2508.02435"><a href="https://arxiv.org/abs/2508.02435">Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking</a><span>Paper, Shengbo Gong et al., 2025</span></li>
+<li class="g-retrieval" data-id="2609.15779"><a href="https://arxiv.org/abs/2609.15779">EvoOntology: A Self-Evolving Ontology Layer for Data Agents</a><span>Paper, Meiduo Chong et al., 2026</span></li>
+<li class="g-retrieval" data-id="2606.14066"><a href="https://arxiv.org/abs/2606.14066">FastContext: Training Efficient Repository Explorer for Coding Agents</a><span>Paper, Shaoqiu Zhang et al., 2026</span></li>
+<li class="g-retrieval" data-id="2609.37226"><a href="https://arxiv.org/abs/2609.37226">Follow the Entities: A Corpus Map for Agentic Search</a><span>Paper, Soyeong Jeong et al., 2026</span></li>
+<li class="g-retrieval" data-id="2505.19445"><a href="https://arxiv.org/abs/2505.19445">MetaGMT: Improving Actionable Interpretability of Graph Multilinear Networks via Meta-Learning Filtration</a><span>Paper, Rishabh Bhattacharya et al., 2025</span></li>
+<li class="g-retrieval" data-id="2609.19656"><a href="https://arxiv.org/abs/2609.19656">Self-Evolving Search Index</a><span>Paper, Sangam Lee et al., 2026</span></li>
+<li class="g-retrieval" data-id="2505.20422"><a href="https://arxiv.org/abs/2505.20422">SEMMA: A Semantic Aware Knowledge Graph Foundation Model</a><span>Paper, Arvindh Arun et al., 2025</span></li>
+<li class="g-retrieval" data-id="2609.03874"><a href="https://arxiv.org/abs/2609.03874">STAIR (STructure Aware Information Retriever): A novel dataset and LLM based retriever for document structure augmentation</a><span>Paper, Vineet Kumar et al., 2026</span></li>
+<li class="g-retrieval" data-id="2310.04562"><a href="https://arxiv.org/abs/2310.04562">Towards Foundation Models for Knowledge Graph Reasoning</a><span>Paper, Mikhail Galkin et al., 2023</span></li>
+<li class="g-retrieval" data-id="2610.08463"><a href="https://arxiv.org/abs/2610.08463">UNREAL: Unifying Retrieval and Long-Context with a Single Model</a><span>Paper, Edan Kinderman et al., 2026</span></li>
+<li class="g-retrieval" data-id="NVIDIA/auto-ontology"><a href="https://github.com/NVIDIA/auto-ontology">auto-ontology</a><span>Repository, NVIDIA</span><span>Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval…</span></li>
+<li class="g-retrieval" data-id="agno-agi/context"><a href="https://github.com/agno-agi/context">context</a><span>Repository, agno-agi</span><span>A self-hosted context manager. @context organizes your work into a private CRM and knowledge base and helps you stay on top of things.</span></li>
+<li class="g-retrieval" data-id="ruc-datalab/EvoOntology"><a href="https://github.com/ruc-datalab/EvoOntology">EvoOntology</a><span>Repository, ruc-datalab</span><span>EvoOntology: A Self-Evolving Ontology Layer for Data Agents EvoOntology插件为Claude Code/Codex 建立&amp;进化本体层</span></li>
+<li class="g-retrieval" data-id="FalkorDB/FalkorDB"><a href="https://github.com/FalkorDB/FalkorDB">FalkorDB</a><span>Repository, FalkorDB</span><span>A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM…</span></li>
+<li class="g-retrieval" data-id="FalkorDB/GraphRAG-SDK"><a href="https://github.com/FalkorDB/GraphRAG-SDK">GraphRAG-SDK</a><span>Repository, FalkorDB</span><span>Build fast and accurate GenAI apps with GraphRAG SDK at scale</span></li>
+<li class="g-retrieval" data-id="HelixDB/helix-foundry"><a href="https://github.com/HelixDB/helix-foundry">helix-foundry</a><span>Repository, HelixDB</span><span>Connect your company&#x27;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at…</span></li>
+<li class="g-retrieval" data-id="OSU-NLP-Group/HippoRAG"><a href="https://github.com/OSU-NLP-Group/HippoRAG">HippoRAG</a><span>Repository, OSU-NLP-Group</span><span>[NeurIPS&#x27;24] HippoRAG is a novel RAG framework inspired by human long-term memory that enables LLMs to continuously integrate knowledge across external documents. RAG…</span></li>
+<li class="g-retrieval" data-id="wenhuchen/KB-Reasoning-Data"><a href="https://github.com/wenhuchen/KB-Reasoning-Data">KB-Reasoning-Data</a><span>Repository, wenhuchen</span><span>The FB15k and NELL-995 Dataset for NAACL18 paper &quot;Variational Knowledge Graph Reasoning&quot;</span></li>
+<li class="g-retrieval" data-id="DeepGraphLearning/ULTRA"><a href="https://github.com/DeepGraphLearning/ULTRA">ULTRA</a><span>Repository, DeepGraphLearning</span><span>A foundation model for knowledge graph reasoning</span></li>
+<li class="g-retrieval" data-id="KnowifyLab/Understand-Anything"><a href="https://github.com/KnowifyLab/Understand-Anything">Understand-Anything</a><span>Repository, KnowifyLab</span><span>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code…</span></li>
+<li class="g-worlds" data-id="2606.12191"><a href="https://arxiv.org/abs/2606.12191">Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application</a><span>Paper, Jiachun Li et al., 2026</span></li>
+<li class="g-worlds" data-id="2502.08691"><a href="https://arxiv.org/abs/2502.08691">AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society</a><span>Paper, Jinghua Piao et al., 2025</span></li>
+<li class="g-worlds" data-id="2608.19880"><a href="https://arxiv.org/abs/2608.19880">EnvHarness: Awakening Static Worlds for Agent Learning</a><span>Paper, Chengsong Huang et al., 2026</span></li>
+<li class="g-worlds" data-id="2606.13662"><a href="https://arxiv.org/abs/2606.13662">EurekAgent: Agent Environment Engineering is All You Need For Autonomous Scientific Discovery</a><span>Paper, Amy Xin et al., 2026</span></li>
+<li class="g-worlds" data-id="2312.03664"><a href="https://arxiv.org/abs/2312.03664">Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia</a><span>Paper, Alexander Sasha Vezhnevets et al., 2023</span></li>
+<li class="g-worlds" data-id="2304.03442"><a href="https://arxiv.org/abs/2304.03442">Generative Agents: Interactive Simulacra of Human Behavior</a><span>Paper, Joon Sung Park et al., 2023</span></li>
+<li class="g-worlds" data-id="2510.04899"><a href="https://arxiv.org/abs/2510.04899">Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding</a><span>Paper, Keane Ong et al., 2025</span></li>
+<li class="g-worlds" data-id="2603.12152"><a href="https://arxiv.org/abs/2603.12152">LifeSim: Long-Horizon User Life Simulator for Personalized Assistant Evaluation</a><span>Paper, Feiyu Duan et al., 2026</span></li>
+<li class="g-worlds" data-id="2606.18208"><a href="https://arxiv.org/abs/2606.18208">Looped World Models</a><span>Paper, Hongyuan Adam Lu et al., 2026</span></li>
+<li class="g-worlds" data-id="2507.08892"><a href="https://arxiv.org/abs/2507.08892">Multi-Actor Generative Artificial Intelligence as a Game Engine</a><span>Paper, Alexander Sasha Vezhnevets et al., 2025</span></li>
+<li class="g-worlds" data-id="2602.10635"><a href="https://arxiv.org/abs/2602.10635">OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization</a><span>Paper, Keane Ong et al., 2026</span></li>
+<li class="g-worlds" data-id="2606.28322"><a href="https://arxiv.org/abs/2606.28322">PerceptionRubrics: Calibrating Multimodal Evaluation to Human Perception</a><span>Paper, Yana Wei et al., 2026</span></li>
+<li class="g-worlds" data-id="2601.07110"><a href="https://arxiv.org/abs/2601.07110">The Need for a Socially-Grounded Persona Framework for User Simulation</a><span>Paper, Pranav Narayanan Venkit et al., 2026</span></li>
+<li class="g-worlds" data-id="2604.08362"><a href="https://arxiv.org/abs/2604.08362">Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces</a><span>Paper, Jiawei Chen et al., 2026</span></li>
+<li class="g-worlds" data-id="2611.00617"><a href="https://arxiv.org/abs/2611.00617">Words Caught in the Heart: Simulating Person-Specific Expression for Self-Opaque Clients in Psychotherapy</a><span>Paper, Mengxi Xiao et al., 2026</span></li>
+<li class="g-worlds" data-id="tsinghua-fib-lab/agentsociety"><a href="https://github.com/tsinghua-fib-lab/agentsociety">agentsociety</a><span>Repository, tsinghua-fib-lab</span><span>AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for…</span></li>
+<li class="g-worlds" data-id="google-deepmind/concordia"><a href="https://github.com/google-deepmind/concordia">concordia</a><span>Repository, google-deepmind</span><span>A library for generative social simulation</span></li>
+<li class="g-worlds" data-id="google-research/envharness"><a href="https://github.com/google-research/envharness">envharness</a><span>Repository, google-research</span></li>
+<li class="g-worlds" data-id="THU-Team-Eureka/EurekAgent"><a href="https://github.com/THU-Team-Eureka/EurekAgent">EurekAgent</a><span>Repository, THU-Team-Eureka</span><span>EurekAgent: an autonomous research system for metric-driven tasks, built with Claude Code. Define the problem and metric. Get breakthrough results.</span></li>
+<li class="g-worlds" data-id="joonspk-research/generative_agents"><a href="https://github.com/joonspk-research/generative_agents">generative_agents</a><span>Repository, joonspk-research</span><span>Generative Agents: Interactive Simulacra of Human Behavior</span></li>
+<li class="g-worlds" data-id="MIT-MI/human_behavior_atlas"><a href="https://github.com/MIT-MI/human_behavior_atlas">human_behavior_atlas</a><span>Repository, MIT-MI</span><span>Official Code Repository for the ICLR 2026 Paper &quot;Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding&quot; &amp; ICML 2026 Paper…</span></li>
+<li class="g-worlds" data-id="dfy37/lifesim"><a href="https://github.com/dfy37/lifesim">lifesim</a><span>Repository, dfy37</span></li>
+<li class="g-worlds" data-id="icip-cas/OmniBehavior"><a href="https://github.com/icip-cas/OmniBehavior">OmniBehavior</a><span>Repository, icip-cas</span><span>[NeurIPS 2026] Code for &quot;Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior…</span></li>
+<li class="g-worlds" data-id="M1chaelPeng/PerceptionRubrics"><a href="https://github.com/M1chaelPeng/PerceptionRubrics">PerceptionRubrics</a><span>Repository, M1chaelPeng</span><span>The code and data for &quot;PerceptionRubrics: Calibrating Multimodal Evaluation to Human Perception&quot; [ICML 2026]</span></li>
+<li class="g-worlds" data-id="SalesforceAIResearch/SCOPE-Persona-Framework"><a href="https://github.com/SalesforceAIResearch/SCOPE-Persona-Framework">SCOPE-Persona-Framework</a><span>Repository, SalesforceAIResearch</span></li>
+<li class="g-worlds" data-id="ruyue0001/trace2env"><a href="https://github.com/ruyue0001/trace2env">trace2env</a><span>Repository, ruyue0001</span><span>Agentic Language World Models</span></li>
+<li class="g-worlds" data-id="yihaohu0118/Trajectory2Gym"><a href="https://github.com/yihaohu0118/Trajectory2Gym">Trajectory2Gym</a><span>Repository, yihaohu0118</span><span>Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents. Official code, training tools, and examples.</span></li>
+<li class="g-worlds" data-id="xerrors/Yuxi"><a href="https://github.com/xerrors/Yuxi">Yuxi</a><span>Repository, xerrors</span><span>可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and…</span></li>
+<li class="g-worlds" data-id="hf:Nemotron-Personas-India"><a href="https://huggingface.co/datasets/nvidia/Nemotron-Personas-India">Nemotron-Personas-India</a><span>Dataset, nvidia</span><span>Synthetic persona dataset on Hugging Face.</span></li>
+<li class="g-worlds" data-id="hf:Nemotron-Personas-USA"><a href="https://huggingface.co/datasets/nvidia/Nemotron-Personas-USA">Nemotron-Personas-USA</a><span>Dataset, nvidia</span><span>Synthetic persona dataset on Hugging Face.</span></li>
+<li class="g-causal" data-id="ceur:3636-4"><a href="https://ceur-ws.org/Vol-3636/paper4.pdf">An Ontology Design Pattern for Representing Causality</a><span>Paper, Utkarshani Jaimini et al., 2023</span></li>
+<li class="g-causal" data-id="doi:10.1038/s41746-026-02871-4"><a href="https://doi.org/10.1038/s41746-026-02871-4">Causal inference and digital twins: a roadmap for the future of clinical trials</a><span>Paper, npj Digital Medicine, 2026</span></li>
+<li class="g-causal" data-id="2311.01412"><a href="https://arxiv.org/abs/2311.01412">Causal Temporal Regime Structure Learning</a><span>Paper, Abdellah Rahmani and Pascal Frossard, 2023</span></li>
+<li class="g-causal" data-id="2509.16629"><a href="https://arxiv.org/abs/2509.16629">Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features</a><span>Paper, Kaichen Xu et al., 2025</span></li>
+<li class="g-causal" data-id="2607.01104"><a href="https://arxiv.org/abs/2607.01104">CausalMix: Data Mixture as Causal Inference for Language Model Training</a><span>Paper, Zinan Tang et al., 2026</span></li>
+<li class="g-causal" data-id="2202.02195"><a href="https://arxiv.org/abs/2202.02195">Deep End-to-end Causal Inference</a><span>Paper, Tomas Geffner et al., 2022</span></li>
+<li class="g-causal" data-id="doi:10.1038/s44401-026-00118-8"><a href="https://doi.org/10.1038/s44401-026-00118-8">Human-in-the-loop AI predictive digital twin to extend virtual precision diabetes care between visits</a><span>Paper, npj Health Systems, 2026</span></li>
+<li class="g-causal" data-id="2610.39302"><a href="https://arxiv.org/abs/2610.39302">Proving and Improving the Platonic Representation Hypothesis with JEPAs</a><span>Paper, Randall Balestriero and Yann LeCun, 2026</span></li>
+<li class="g-causal" data-id="2210.14706"><a href="https://arxiv.org/abs/2210.14706">Rhino: Deep Causal Temporal Relationship Learning With History-dependent Noise</a><span>Paper, Wenbo Gong et al., 2022</span></li>
+<li class="g-causal" data-id="2605.22759"><a href="https://arxiv.org/abs/2605.22759">Towards a General Intelligence and Interface for Wearable Health Data</a><span>Paper, Girish Narayanswamy et al., 2026</span></li>
+<li class="g-causal" data-id="Biwei-Huang/Causal-Discovery-from-Nonstationary-Heterogeneous-Data"><a href="https://github.com/Biwei-Huang/Causal-Discovery-from-Nonstationary-Heterogeneous-Data">Causal-Discovery-from-Nonstationary-Heterogeneous-Data</a><span>Repository, Biwei-Huang</span><span>Causal Discovery from Nonstationary/Heterogeneous Data.</span></li>
+<li class="g-causal" data-id="ckassaad/causal_discovery_for_time_series"><a href="https://github.com/ckassaad/causal_discovery_for_time_series">causal_discovery_for_time_series</a><span>Repository, ckassaad</span><span>Causal discovery for time series</span></li>
+<li class="g-causal" data-id="microsoft/causica"><a href="https://github.com/microsoft/causica">causica</a><span>Repository, microsoft</span></li>
+<li class="g-tools" data-id="2602.21548"><a href="https://arxiv.org/abs/2602.21548">DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference</a><span>Paper, Yongtong Wu et al., 2026</span></li>
+<li class="g-tools" data-id="Imbad0202/academic-research-skills"><a href="https://github.com/Imbad0202/academic-research-skills">academic-research-skills</a><span>Repository, Imbad0202</span><span>Academic Research Skills for Claude Code: research → write → review → revise → finalize</span></li>
+<li class="g-tools" data-id="agno-agi/agentos-docker-template"><a href="https://github.com/agno-agi/agentos-docker-template">agentos-docker-template</a><span>Repository, agno-agi</span><span>AgentOS Docker Template</span></li>
+<li class="g-tools" data-id="agentskills/agentskills"><a href="https://github.com/agentskills/agentskills">agentskills</a><span>Repository, agentskills</span><span>Specification and documentation for Agent Skills</span></li>
+<li class="g-tools" data-id="agno-agi/agno"><a href="https://github.com/agno-agi/agno">agno</a><span>Repository, agno-agi</span><span>The proactive agent platform</span></li>
+<li class="g-tools" data-id="google/artemis"><a href="https://github.com/google/artemis">artemis</a><span>Repository, google</span><span>ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI…</span></li>
+<li class="g-tools" data-id="cloudflare/computer"><a href="https://github.com/cloudflare/computer">computer</a><span>Repository, cloudflare</span><span>Give your agent a computer</span></li>
+<li class="g-tools" data-id="agno-agi/dash"><a href="https://github.com/agno-agi/dash">dash</a><span>Repository, agno-agi</span><span>A self-learning data agent built with systems engineering principles. It grounds answers in 6 layers of context and improves with every query.</span></li>
+<li class="g-tools" data-id="HKUDS/DeepTutor"><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a><span>Repository, HKUDS</span><span>DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info</span></li>
+<li class="g-tools" data-id="deepfounder-ai/desigma"><a href="https://github.com/deepfounder-ai/desigma">desigma</a><span>Repository, deepfounder-ai</span><span>Free Figma alternative made on Rust</span></li>
+<li class="g-tools" data-id="agno-agi/docs"><a href="https://github.com/agno-agi/docs">docs</a><span>Repository, agno-agi</span><span>Docs for Agno: build multi-agent systems that learn.</span></li>
+<li class="g-tools" data-id="qualcomm/GenieX"><a href="https://github.com/qualcomm/GenieX">GenieX</a><span>Repository, qualcomm</span><span>Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code</span></li>
+<li class="g-tools" data-id="lucasmarkes/hairline"><a href="https://github.com/lucasmarkes/hairline">hairline</a><span>Repository, lucasmarkes</span><span>Isometric line figures that answer the pointer. For React and for anything with a DOM.</span></li>
+<li class="g-tools" data-id="LawnchairLauncher/lawnfeed"><a href="https://github.com/LawnchairLauncher/lawnfeed">lawnfeed</a><span>Repository, LawnchairLauncher</span><span>Adds Google Feed to Lawnchair.</span></li>
+<li class="g-tools" data-id="nano-muse/nanoMuse"><a href="https://github.com/nano-muse/nanoMuse">nanoMuse</a><span>Repository, nano-muse</span><span>nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed…</span></li>
+<li class="g-tools" data-id="h4ckf0r0day/obscura"><a href="https://github.com/h4ckf0r0day/obscura">obscura</a><span>Repository, h4ckf0r0day</span><span>The headless browser for AI agents and web scraping</span></li>
+<li class="g-tools" data-id="cheaper-inference/OmniRoute"><a href="https://github.com/cheaper-inference/OmniRoute">OmniRoute</a><span>Repository, cheaper-inference</span><span>~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token…</span></li>
+<li class="g-tools" data-id="thesysdev/open-intelligent-ui"><a href="https://github.com/thesysdev/open-intelligent-ui">open-intelligent-ui</a><span>Repository, thesysdev</span><span>An open-source take on ChatGPT&#x27;s Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI.</span></li>
+<li class="g-tools" data-id="vibrantlabsai/ragas"><a href="https://github.com/vibrantlabsai/ragas">ragas</a><span>Repository, vibrantlabsai</span><span>Supercharge Your LLM Application Evaluations</span></li>
+<li class="g-tools" data-id="google/skills"><a href="https://github.com/google/skills">skills</a><span>Repository, google</span><span>Agent Skills for Google products and technologies</span></li>
+<li class="g-tools" data-id="razorpay/slashdocs"><a href="https://github.com/razorpay/slashdocs">slashdocs</a><span>Repository, razorpay</span><span>Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions.</span></li>
+<li class="g-tools" data-id="perplexityai/SPACE"><a href="https://github.com/perplexityai/SPACE">SPACE</a><span>Repository, perplexityai</span><span>Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.</span></li>
+<li class="g-tools" data-id="Anil-matcha/suparagent"><a href="https://github.com/Anil-matcha/suparagent">suparagent</a><span>Repository, Anil-matcha</span><span>Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory…</span></li>
+<li class="g-tools" data-id="AbuZar-Ansarii/Ultron"><a href="https://github.com/AbuZar-Ansarii/Ultron">Ultron</a><span>Repository, AbuZar-Ansarii</span><span>Autonomous desktop intelligence with MCU Ultron persona, mood-aware workspace orchestration, cyber security sentry, and full PC control.</span></li>
+<li class="g-tools" data-id="guillaumemeyer/watermarks-remover"><a href="https://github.com/guillaumemeyer/watermarks-remover">watermarks-remover</a><span>Repository, guillaumemeyer</span><span>A privacy-first app that strips AI watermarks from content you own.</span></li>
+</ul></div></div>
+  </div>
+</section>
+
+<section id="games" class="deep games">
+  <div class="col wide"><h2>Pass the time</h2><p>Three small games built from the same ideas as the rest of the page. They run in the page and keep your best score on your own device.</p></div>
+  <div class="posters">
+    <button class="poster p1" data-game="reckon"><canvas width="640" height="420" aria-hidden="true"></canvas><b>Dead Reckoning</b><span>Sail to every buoy. Your engine is weak and the currents are not, so read the water.</span></button>
+    <button class="poster p2" data-game="backdoor"><canvas width="640" height="420" aria-hidden="true"></canvas><b>Back Door</b><span>Block the false paths in a causal graph without opening new ones. The levels never run out.</span></button>
+    <button class="poster p3" data-game="window"><canvas width="640" height="420" aria-hidden="true"></canvas><b>Twelve Slots</b><span>Your memory holds twelve blocks and the messages keep coming. Decide what to forget.</span></button>
+  </div>
+</section>
+
+<section id="motto" aria-label="Motto"><figure><svg class="emblem" viewBox="-300 -320 600 600" aria-hidden="true"><g fill="none" stroke="var(--foam)" stroke-linecap="round" opacity=".55"><g transform="rotate(0)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(45)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(90)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(135)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(180)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(225)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(270)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><g transform="rotate(315)"><path d="M0 -58 V-214" stroke-width="17"/><path d="M0 -214 V-250" stroke-width="28"/></g><circle r="178" stroke-width="30"/><circle r="56" stroke-width="20"/><circle r="12" stroke-width="16"/></g><g transform="translate(34 -188) rotate(14)"><ellipse cy="26" rx="158" ry="44" fill="#d9a93f"/><path d="M-88 24 C-90 -96 90 -96 88 24 Q0 56 -88 24Z" fill="#f0c65a"/><path d="M-88 0 Q0 34 88 0 L88 24 Q0 56 -88 24Z" fill="var(--buoy)"/><path d="M-126 30 Q0 74 126 30" fill="none" stroke="#a97c24" stroke-width="4" stroke-dasharray="10 12"/></g></svg><p class="vow"><span style="--at:0">If I die</span> <span style="--at:.2">fighting for it,</span> <span style="--at:.52;--hit:100">then I die.</span></p></figure></section>
+
+<section id="seabed" class="deep seabed" data-form="4">
+  <div class="col">
+    <h2>That&rsquo;s the bottom.</h2>
+    <p>I pitch, negotiate, run operations and bring people together, and I&rsquo;m happiest with a room to win over.</p><p>I&rsquo;m open to working on something together, and that includes co-founding. If you have a hard problem and want someone who will build it and sell it, write to me.</p>
+    <p class="hailing"><a href="mailto:pritammukherjeejoey786@gmail.com">pritammukherjeejoey786@gmail.com</a><a href="https://www.linkedin.com/in/joe-mukherjee786/">LinkedIn</a><a href="https://github.com/JoeMukherjee">GitHub</a></p>
+  </div>
+  <dl class="log">
+    <div><dt>Feb 2025 to now</dt><dd>AI Engineer, Dotsin.ai x Assessli, Bengaluru</dd></div>
+    <div><dt>2022 to 2024</dt><dd>Master of Computer Applications, Meghnad Saha Institute of Technology, Kolkata. CGPA 8.15</dd></div>
+    <div><dt>2019 to 2022</dt><dd>B.Sc. Computer Science (Hons.), West Bengal State University. CGPA 9.09</dd></div>
+    <div><dt>Works with</dt><dd>Python, TypeScript, LangGraph, Agno, MCP, FastAPI, vLLM, OpenVINO, PyTorch, Databricks, Memgraph, Neo4j, Qdrant, Postgres, Kafka, Redis</dd></div>
+  </dl>
+  <footer><p>Drawn in code with three.js and D3. <span id="engine">The sea is a still picture in this browser.</span> No trackers and no third-party requests.</p><p><a href="#surface">Swim back up</a></p></footer>
+</section>
+</main>
+
+<dialog id="play" aria-labelledby="play-t"><header><h2 id="play-t"></h2><p id="play-s" aria-live="polite"></p><button id="play-x">Close</button></header><div id="stage"></div></dialog>
+<noscript><style>#fig-pipe .plot,#fig-voi .plot,#fig-voi .slide,.lib-tools,.lib-graph,.posters,#fig-beta,#fig-loops{display:none}</style></noscript>
+</body>
+</html>

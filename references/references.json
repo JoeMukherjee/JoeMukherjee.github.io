@@ -1,0 +1,2385 @@
+{
+ "nodes": [
+  {
+   "id": "2202.02195",
+   "k": "paper",
+   "t": "Deep End-to-end Causal Inference",
+   "a": "Tomas Geffner et al.",
+   "y": 2022,
+   "u": "https://arxiv.org/abs/2202.02195",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2210.14706",
+   "k": "paper",
+   "t": "Rhino: Deep Causal Temporal Relationship Learning With History-dependent Noise",
+   "a": "Wenbo Gong et al.",
+   "y": 2022,
+   "u": "https://arxiv.org/abs/2210.14706",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2304.03442",
+   "k": "paper",
+   "t": "Generative Agents: Interactive Simulacra of Human Behavior",
+   "a": "Joon Sung Park et al.",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2304.03442",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2310.04562",
+   "k": "paper",
+   "t": "Towards Foundation Models for Knowledge Graph Reasoning",
+   "a": "Mikhail Galkin et al.",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2310.04562",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "2311.01412",
+   "k": "paper",
+   "t": "Causal Temporal Regime Structure Learning",
+   "a": "Abdellah Rahmani and Pascal Frossard",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2311.01412",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2312.03664",
+   "k": "paper",
+   "t": "Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia",
+   "a": "Alexander Sasha Vezhnevets et al.",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2312.03664",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2502.08691",
+   "k": "paper",
+   "t": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+   "a": "Jinghua Piao et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2502.08691",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2504.08066",
+   "k": "paper",
+   "t": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+   "a": "Yutaro Yamada et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2504.08066",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2505.19445",
+   "k": "paper",
+   "t": "MetaGMT: Improving Actionable Interpretability of Graph Multilinear Networks via Meta-Learning Filtration",
+   "a": "Rishabh Bhattacharya et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2505.19445",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "2505.20422",
+   "k": "paper",
+   "t": "SEMMA: A Semantic Aware Knowledge Graph Foundation Model",
+   "a": "Arvindh Arun et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2505.20422",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "2505.22954",
+   "k": "paper",
+   "t": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+   "a": "Jenny Zhang et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2505.22954",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2507.08892",
+   "k": "paper",
+   "t": "Multi-Actor Generative Artificial Intelligence as a Game Engine",
+   "a": "Alexander Sasha Vezhnevets et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2507.08892",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2507.19457",
+   "k": "paper",
+   "t": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+   "a": "Lakshya A Agrawal et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2507.19457",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2508.06433",
+   "k": "paper",
+   "t": "Memp: Exploring Agent Procedural Memory",
+   "a": "Runnan Fang et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2508.06433",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2509.16629",
+   "k": "paper",
+   "t": "Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features",
+   "a": "Kaichen Xu et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2509.16629",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2509.25911",
+   "k": "paper",
+   "t": "Mem-α: Learning Memory Construction via Reinforcement Learning",
+   "a": "Yu Wang et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2509.25911",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2510.04899",
+   "k": "paper",
+   "t": "Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding",
+   "a": "Keane Ong et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2510.04899",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2510.06664",
+   "k": "paper",
+   "t": "ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory",
+   "a": "Yunzhong Xiao et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2510.06664",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2510.16392",
+   "k": "paper",
+   "t": "RGMem: Renormalization Group-inspired Memory Evolution for Language Agents",
+   "a": "Ao Tian et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2510.16392",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2511.02805",
+   "k": "paper",
+   "t": "MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End Reinforcement Learning",
+   "a": "Qianhao Yuan et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2511.02805",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2512.10696",
+   "k": "paper",
+   "t": "Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution",
+   "a": "Zouying Cao et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2512.10696",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2512.13564",
+   "k": "paper",
+   "t": "Memory in the Age of AI Agents",
+   "a": "Yuyang Hu et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2512.13564",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2601.02553",
+   "k": "paper",
+   "t": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
+   "a": "Jiaqi Liu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2601.02553",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2601.04170",
+   "k": "paper",
+   "t": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
+   "a": "Abhishek Rath",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2601.04170",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2601.07110",
+   "k": "paper",
+   "t": "The Need for a Socially-Grounded Persona Framework for User Simulation",
+   "a": "Pranav Narayanan Venkit et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2601.07110",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2601.16621",
+   "k": "paper",
+   "t": "How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants",
+   "a": "Xueyang Feng et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2601.16621",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2602.03315",
+   "k": "paper",
+   "t": "Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity",
+   "a": "Menglin Xia et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2602.03315",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2602.10635",
+   "k": "paper",
+   "t": "OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization",
+   "a": "Keane Ong et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2602.10635",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2602.21548",
+   "k": "paper",
+   "t": "DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference",
+   "a": "Yongtong Wu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2602.21548",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "2602.22680",
+   "k": "paper",
+   "t": "Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions",
+   "a": "Yue Xu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2602.22680",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2603.04191",
+   "k": "paper",
+   "t": "Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions",
+   "a": "Qianyun Guo et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.04191",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2603.12152",
+   "k": "paper",
+   "t": "LifeSim: Long-Horizon User Life Simulator for Personalized Assistant Evaluation",
+   "a": "Feiyu Duan et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.12152",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2603.13017",
+   "k": "paper",
+   "t": "Structured Distillation for Personalized Agent Memory: 11x Token Reduction with Retrieval Preservation",
+   "a": "Sydney Lewis",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.13017",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2603.28052",
+   "k": "paper",
+   "t": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+   "a": "Yoonho Lee et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.28052",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2604.08362",
+   "k": "paper",
+   "t": "Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces",
+   "a": "Jiawei Chen et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2604.08362",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2604.15877",
+   "k": "paper",
+   "t": "Experience Compression Spectrum: Unifying Memory, Skills, and Rules in LLM Agents",
+   "a": "Xing Zhang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2604.15877",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2604.25850",
+   "k": "paper",
+   "t": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+   "a": "Jiahang Lin et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2604.25850",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2605.20616",
+   "k": "paper",
+   "t": "Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents",
+   "a": "Chongrui Ye et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.20616",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2605.22759",
+   "k": "paper",
+   "t": "Towards a General Intelligence and Interface for Wearable Health Data",
+   "a": "Girish Narayanswamy et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.22759",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2605.26086",
+   "k": "paper",
+   "t": "Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World",
+   "a": "Yusong Lin et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.26086",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2605.27276",
+   "k": "paper",
+   "t": "SIA: Self Improving AI with Harness & Weight Updates",
+   "a": "Prannay Hebbar et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.27276",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2605.28705",
+   "k": "paper",
+   "t": "Understanding Generalization and Forgetting in In-Context Continual Learning",
+   "a": "Guangyu Li et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.28705",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2605.30322",
+   "k": "paper",
+   "t": "Gram: Assessing sabotage propensities via automated alignment auditing",
+   "a": "David Lindner et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2605.30322",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2606.01435",
+   "k": "paper",
+   "t": "Reliable Post-Retrieval Assembly for Agent Memory: Separating Evidence Extraction from Policy Execution",
+   "a": "Vikas Reddy and Sumanth Reddy Challaram",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.01435",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2606.01779",
+   "k": "paper",
+   "t": "HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems",
+   "a": "Mingju Chen et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.01779",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2606.05922",
+   "k": "paper",
+   "t": "Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference",
+   "a": "Wenbo Pan et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.05922",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2606.06240",
+   "k": "paper",
+   "t": "TOKI: A Bitemporal Operator Algebra for Contradiction Resolution in LLM-Agent Persistent Memory",
+   "a": "Ziming Wang",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.06240",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2606.09498",
+   "k": "paper",
+   "t": "Self-Harness: Harnesses That Improve Themselves",
+   "a": "Hangfan Zhang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.09498",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2606.12191",
+   "k": "paper",
+   "t": "Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application",
+   "a": "Jiachun Li et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.12191",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2606.12683",
+   "k": "paper",
+   "t": "From AGI to ASI",
+   "a": "Tim Genewein et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.12683",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2606.13662",
+   "k": "paper",
+   "t": "EurekAgent: Agent Environment Engineering is All You Need For Autonomous Scientific Discovery",
+   "a": "Amy Xin et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.13662",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2606.14066",
+   "k": "paper",
+   "t": "FastContext: Training Efficient Repository Explorer for Coding Agents",
+   "a": "Shaoqiu Zhang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.14066",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "2606.15903",
+   "k": "paper",
+   "t": "Control-Plane Placement Shapes Forgetting: An Architectural Study of Agent Memory Across Thirteen System Configurations",
+   "a": "Dongxu Yang",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.15903",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2606.18208",
+   "k": "paper",
+   "t": "Looped World Models",
+   "a": "Hongyuan Adam Lu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.18208",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2606.24428",
+   "k": "paper",
+   "t": "Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning",
+   "a": "Shiding Zhu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.24428",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2606.26511",
+   "k": "paper",
+   "t": "Temporal Validity in Retrieval Memory: Eliminating Stale-Fact Errors for AI Agents over Evolving Knowledge",
+   "a": "Neeraj Yadav",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.26511",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2606.28322",
+   "k": "paper",
+   "t": "PerceptionRubrics: Calibrating Multimodal Evaluation to Human Perception",
+   "a": "Yana Wei et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.28322",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2607.01104",
+   "k": "paper",
+   "t": "CausalMix: Data Mixture as Causal Inference for Language Model Training",
+   "a": "Zinan Tang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.01104",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "2607.01120",
+   "k": "paper",
+   "t": "Next-Generation Agentic Reinforcement Learning Systems Enable Self-Evolving Agents",
+   "a": "Ran Yan et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.01120",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2607.01935",
+   "k": "paper",
+   "t": "A-TMA: Decoupling State-Aware Memory Failures in Long-Term Agent Memory",
+   "a": "Zitong Shi et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.01935",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2607.02303",
+   "k": "paper",
+   "t": "A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets",
+   "a": "Wanyun Cui",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.02303",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "2607.07847",
+   "k": "paper",
+   "t": "When Does Continual Learning Require Learning",
+   "a": "Anne Harrington et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.07847",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2607.13104",
+   "k": "paper",
+   "t": "Self-Improvements in Modern Agentic Systems: A Survey",
+   "a": "Zhe Ren et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.13104",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2608.19880",
+   "k": "paper",
+   "t": "EnvHarness: Awakening Static Worlds for Agent Learning",
+   "a": "Chengsong Huang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2608.19880",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "2609.03874",
+   "k": "paper",
+   "t": "STAIR (STructure Aware Information Retriever): A novel dataset and LLM based retriever for document structure augmentation",
+   "a": "Vineet Kumar et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.03874",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.11873",
+   "k": "paper",
+   "t": "The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement",
+   "a": "Yi Duan et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.11873",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2609.15779",
+   "k": "paper",
+   "t": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents",
+   "a": "Meiduo Chong et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.15779",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "2609.15983",
+   "k": "paper",
+   "t": "Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science",
+   "a": "Honghao Lin et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.15983",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2609.19656",
+   "k": "paper",
+   "t": "Self-Evolving Search Index",
+   "a": "Sangam Lee et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.19656",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.20519",
+   "k": "paper",
+   "t": "SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness",
+   "a": "Haozhe Liu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.20519",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2609.22086",
+   "k": "paper",
+   "t": "Designer-RSI: Evolving Procedural Memory from User Traffic for Graphic Design Agent",
+   "a": "Hongyang Du et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.22086",
+   "g": "memory",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.24972",
+   "k": "paper",
+   "t": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+   "a": "Peng Xia et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.24972",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "2609.37226",
+   "k": "paper",
+   "t": "Follow the Entities: A Corpus Map for Agentic Search",
+   "a": "Soyeong Jeong et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.37226",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.37968",
+   "k": "paper",
+   "t": "SelfSearch: Reward-Free Search for Self-Improving Agents",
+   "a": "Jungwoo Yang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.37968",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.40169",
+   "k": "paper",
+   "t": "Learning from Research: Toward Lifelong Agent Harness Evolution",
+   "a": "Jingbo Yang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.40169",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.08077",
+   "k": "paper",
+   "t": "Self-Retrospection Distillation: Turning Post-hoc Experiences into Prior Foresight",
+   "a": "Haoxiang Zhang et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.08077",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.08463",
+   "k": "paper",
+   "t": "UNREAL: Unifying Retrieval and Long-Context with a Single Model",
+   "a": "Edan Kinderman et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.08463",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.08902",
+   "k": "paper",
+   "t": "Agent Plasticity: Measuring Self-Improvement Through Experience",
+   "a": "Harman Singh et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.08902",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.12668",
+   "k": "paper",
+   "t": "Recurrent Harness for Agentic Continual Learning",
+   "a": "Yuxin Xiao et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.12668",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.13025",
+   "k": "paper",
+   "t": "Evo²: Evolving the Evolver through Weight-Harness Co-Evolution",
+   "a": "Chejian Xu et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.13025",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "2610.39302",
+   "k": "paper",
+   "t": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+   "a": "Randall Balestriero and Yann LeCun",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2610.39302",
+   "g": "causal",
+   "s": "shelf"
+  },
+  {
+   "id": "2611.00617",
+   "k": "paper",
+   "t": "Words Caught in the Heart: Simulating Person-Specific Expression for Self-Opaque Clients in Psychotherapy",
+   "a": "Mengxi Xiao et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2611.00617",
+   "g": "worlds",
+   "s": "shelf"
+  },
+  {
+   "id": "2609.14858",
+   "k": "paper",
+   "t": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+   "a": "Tong Zheng et al.",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2609.14858",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "2508.02435",
+   "k": "paper",
+   "t": "Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking",
+   "a": "Shengbo Gong et al.",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2508.02435",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "doi:10.1038/s41746-026-02871-4",
+   "k": "paper",
+   "t": "Causal inference and digital twins: a roadmap for the future of clinical trials",
+   "a": "npj Digital Medicine",
+   "y": 2026,
+   "u": "https://doi.org/10.1038/s41746-026-02871-4",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "doi:10.1038/s44401-026-00118-8",
+   "k": "paper",
+   "t": "Human-in-the-loop AI predictive digital twin to extend virtual precision diabetes care between visits",
+   "a": "npj Health Systems",
+   "y": 2026,
+   "u": "https://doi.org/10.1038/s44401-026-00118-8",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "ceur:3636-4",
+   "k": "paper",
+   "t": "An Ontology Design Pattern for Representing Causality",
+   "a": "Utkarshani Jaimini et al.",
+   "y": 2023,
+   "u": "https://ceur-ws.org/Vol-3636/paper4.pdf",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "NirDiamant/Agent_Memory_Techniques",
+   "k": "repo",
+   "t": "Agent_Memory_Techniques",
+   "a": "NirDiamant",
+   "d": "Agent memory for LLMs: 30 runnable Jupyter notebooks covering conversation buffers, vector stores, knowledge graphs, episodic and semantic memory, MemGPT, Mem0, Letta…",
+   "u": "https://github.com/NirDiamant/Agent_Memory_Techniques",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "zjunlp/MemP",
+   "k": "repo",
+   "t": "MemP",
+   "a": "zjunlp",
+   "d": "[ACL 2026] MemP: Exploring Agent Procedural Memory",
+   "u": "https://github.com/zjunlp/MemP",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "icip-cas/MemSearcher",
+   "k": "repo",
+   "t": "MemSearcher",
+   "a": "icip-cas",
+   "d": "MemSearcher is a search agent that keeps a compact, iteratively-updated memory instead of the full interaction history, trained end-to-end with multi-context GRPO.",
+   "u": "https://github.com/icip-cas/MemSearcher",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "aiming-lab/SimpleMem",
+   "k": "repo",
+   "t": "SimpleMem",
+   "a": "aiming-lab",
+   "d": "[ICML'26] SimpleMem: Efficient Lifelong Memory for LLM Agents — Text & Multimodal",
+   "u": "https://github.com/aiming-lab/SimpleMem",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "google-deepmind/concordia",
+   "k": "repo",
+   "t": "concordia",
+   "a": "google-deepmind",
+   "d": "A library for generative social simulation",
+   "u": "https://github.com/google-deepmind/concordia",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "THU-Team-Eureka/EurekAgent",
+   "k": "repo",
+   "t": "EurekAgent",
+   "a": "THU-Team-Eureka",
+   "d": "EurekAgent: an autonomous research system for metric-driven tasks, built with Claude Code. Define the problem and metric. Get breakthrough results.",
+   "u": "https://github.com/THU-Team-Eureka/EurekAgent",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "xerrors/Yuxi",
+   "k": "repo",
+   "t": "Yuxi",
+   "a": "xerrors",
+   "d": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and…",
+   "u": "https://github.com/xerrors/Yuxi",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "ckassaad/causal_discovery_for_time_series",
+   "k": "repo",
+   "t": "causal_discovery_for_time_series",
+   "a": "ckassaad",
+   "d": "Causal discovery for time series",
+   "u": "https://github.com/ckassaad/causal_discovery_for_time_series",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "microsoft/causica",
+   "k": "repo",
+   "t": "causica",
+   "a": "microsoft",
+   "d": "",
+   "u": "https://github.com/microsoft/causica",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "browser-use/browser-harness",
+   "k": "repo",
+   "t": "browser-harness",
+   "a": "browser-use",
+   "d": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+   "u": "https://github.com/browser-use/browser-harness",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "mingju-c/HarnessForge",
+   "k": "repo",
+   "t": "HarnessForge",
+   "a": "mingju-c",
+   "d": "[EMNLP'26 Oral] HarnessForge",
+   "u": "https://github.com/mingju-c/HarnessForge",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "KnowifyLab/Understand-Anything",
+   "k": "repo",
+   "t": "Understand-Anything",
+   "a": "KnowifyLab",
+   "d": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code…",
+   "u": "https://github.com/KnowifyLab/Understand-Anything",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "AbuZar-Ansarii/Ultron",
+   "k": "repo",
+   "t": "Ultron",
+   "a": "AbuZar-Ansarii",
+   "d": "Autonomous desktop intelligence with MCU Ultron persona, mood-aware workspace orchestration, cyber security sentry, and full PC control.",
+   "u": "https://github.com/AbuZar-Ansarii/Ultron",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "amosblomqvist/learnharness",
+   "k": "repo",
+   "t": "learnharness",
+   "a": "amosblomqvist",
+   "d": "Agent harness for learning difficult things.",
+   "u": "https://github.com/amosblomqvist/learnharness",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "Anil-matcha/suparagent",
+   "k": "repo",
+   "t": "suparagent",
+   "a": "Anil-matcha",
+   "d": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory…",
+   "u": "https://github.com/Anil-matcha/suparagent",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "cheaper-inference/OmniRoute",
+   "k": "repo",
+   "t": "OmniRoute",
+   "a": "cheaper-inference",
+   "d": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token…",
+   "u": "https://github.com/cheaper-inference/OmniRoute",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "cloudflare/computer",
+   "k": "repo",
+   "t": "computer",
+   "a": "cloudflare",
+   "d": "Give your agent a computer",
+   "u": "https://github.com/cloudflare/computer",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "DEEP-JLU/MemAdapter",
+   "k": "repo",
+   "t": "MemAdapter",
+   "a": "DEEP-JLU",
+   "d": "MemAdapter: Counterfactual Adaptation Against Memory-induced Sycophancy",
+   "u": "https://github.com/DEEP-JLU/MemAdapter",
+   "g": "memory",
+   "s": "shelf"
+  },
+  {
+   "id": "deepfounder-ai/desigma",
+   "k": "repo",
+   "t": "desigma",
+   "a": "deepfounder-ai",
+   "d": "Free Figma alternative made on Rust",
+   "u": "https://github.com/deepfounder-ai/desigma",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "deepseek-ai/dsh-superagent-prototype",
+   "k": "repo",
+   "t": "dsh-superagent-prototype",
+   "a": "deepseek-ai",
+   "d": "Towards a More Autonomous Agent System",
+   "u": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "google/artemis",
+   "k": "repo",
+   "t": "artemis",
+   "a": "google",
+   "d": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI…",
+   "u": "https://github.com/google/artemis",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "google/ax",
+   "k": "repo",
+   "t": "ax",
+   "a": "google",
+   "d": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+   "u": "https://github.com/google/ax",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "google/skills",
+   "k": "repo",
+   "t": "skills",
+   "a": "google",
+   "d": "Agent Skills for Google products and technologies",
+   "u": "https://github.com/google/skills",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "google-research/harness2",
+   "k": "repo",
+   "t": "harness2",
+   "a": "google-research",
+   "d": "",
+   "u": "https://github.com/google-research/harness2",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "google-research/rrsi",
+   "k": "repo",
+   "t": "rrsi",
+   "a": "google-research",
+   "d": "",
+   "u": "https://github.com/google-research/rrsi",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "guillaumemeyer/watermarks-remover",
+   "k": "repo",
+   "t": "watermarks-remover",
+   "a": "guillaumemeyer",
+   "d": "A privacy-first app that strips AI watermarks from content you own.",
+   "u": "https://github.com/guillaumemeyer/watermarks-remover",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "h4ckf0r0day/obscura",
+   "k": "repo",
+   "t": "obscura",
+   "a": "h4ckf0r0day",
+   "d": "The headless browser for AI agents and web scraping",
+   "u": "https://github.com/h4ckf0r0day/obscura",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "HelixDB/helix-foundry",
+   "k": "repo",
+   "t": "helix-foundry",
+   "a": "HelixDB",
+   "d": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at…",
+   "u": "https://github.com/HelixDB/helix-foundry",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "HKUDS/DeepTutor",
+   "k": "repo",
+   "t": "DeepTutor",
+   "a": "HKUDS",
+   "d": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+   "u": "https://github.com/HKUDS/DeepTutor",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "Imbad0202/academic-research-skills",
+   "k": "repo",
+   "t": "academic-research-skills",
+   "a": "Imbad0202",
+   "d": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+   "u": "https://github.com/Imbad0202/academic-research-skills",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "LawnchairLauncher/lawnfeed",
+   "k": "repo",
+   "t": "lawnfeed",
+   "a": "LawnchairLauncher",
+   "d": "Adds Google Feed to Lawnchair.",
+   "u": "https://github.com/LawnchairLauncher/lawnfeed",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "lucasmarkes/hairline",
+   "k": "repo",
+   "t": "hairline",
+   "a": "lucasmarkes",
+   "d": "Isometric line figures that answer the pointer. For React and for anything with a DOM.",
+   "u": "https://github.com/lucasmarkes/hairline",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "nano-muse/nanoMuse",
+   "k": "repo",
+   "t": "nanoMuse",
+   "a": "nano-muse",
+   "d": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed…",
+   "u": "https://github.com/nano-muse/nanoMuse",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "nesquena/hermes-webui",
+   "k": "repo",
+   "t": "hermes-webui",
+   "a": "nesquena",
+   "d": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+   "u": "https://github.com/nesquena/hermes-webui",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "NVIDIA/auto-ontology",
+   "k": "repo",
+   "t": "auto-ontology",
+   "a": "NVIDIA",
+   "d": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval…",
+   "u": "https://github.com/NVIDIA/auto-ontology",
+   "g": "retrieval",
+   "s": "shelf"
+  },
+  {
+   "id": "perplexityai/SPACE",
+   "k": "repo",
+   "t": "SPACE",
+   "a": "perplexityai",
+   "d": "Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.",
+   "u": "https://github.com/perplexityai/SPACE",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "Q00/ouroboros",
+   "k": "repo",
+   "t": "ouroboros",
+   "a": "Q00",
+   "d": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code…",
+   "u": "https://github.com/Q00/ouroboros",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "qiancheng-apodex/MetaSkill-AI4AI",
+   "k": "repo",
+   "t": "MetaSkill-AI4AI",
+   "a": "qiancheng-apodex",
+   "d": "",
+   "u": "https://github.com/qiancheng-apodex/MetaSkill-AI4AI",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "qualcomm/GenieX",
+   "k": "repo",
+   "t": "GenieX",
+   "a": "qualcomm",
+   "d": "Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code",
+   "u": "https://github.com/qualcomm/GenieX",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "razorpay/slashdocs",
+   "k": "repo",
+   "t": "slashdocs",
+   "a": "razorpay",
+   "d": "Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions.",
+   "u": "https://github.com/razorpay/slashdocs",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "RUC-NLPIR/FlashRSI",
+   "k": "repo",
+   "t": "FlashRSI",
+   "a": "RUC-NLPIR",
+   "d": "A Unified Framework for Efficient RSI Research",
+   "u": "https://github.com/RUC-NLPIR/FlashRSI",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "ruyue0001/trace2env",
+   "k": "repo",
+   "t": "trace2env",
+   "a": "ruyue0001",
+   "d": "Agentic Language World Models",
+   "u": "https://github.com/ruyue0001/trace2env",
+   "g": "worlds",
+   "s": "shelf"
+  },
+  {
+   "id": "snap-stanford/memorilla",
+   "k": "repo",
+   "t": "memorilla",
+   "a": "snap-stanford",
+   "d": "Memorilla: Latent Semantic Memory for LLMs",
+   "u": "https://github.com/snap-stanford/memorilla",
+   "g": "memory",
+   "s": "shelf"
+  },
+  {
+   "id": "thesysdev/open-intelligent-ui",
+   "k": "repo",
+   "t": "open-intelligent-ui",
+   "a": "thesysdev",
+   "d": "An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI.",
+   "u": "https://github.com/thesysdev/open-intelligent-ui",
+   "g": "tools",
+   "s": "shelf"
+  },
+  {
+   "id": "truefoundry/trueforge",
+   "k": "repo",
+   "t": "trueforge",
+   "a": "truefoundry",
+   "d": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+   "u": "https://github.com/truefoundry/trueforge",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "XMUDeepLIT/EvoMemState",
+   "k": "repo",
+   "t": "EvoMemState",
+   "a": "XMUDeepLIT",
+   "d": "Code for \"EvoMemState: Evolving Memory State for Personal Agents\"",
+   "u": "https://github.com/XMUDeepLIT/EvoMemState",
+   "g": "memory",
+   "s": "shelf"
+  },
+  {
+   "id": "yihaohu0118/Trajectory2Gym",
+   "k": "repo",
+   "t": "Trajectory2Gym",
+   "a": "yihaohu0118",
+   "d": "Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents. Official code, training tools, and examples.",
+   "u": "https://github.com/yihaohu0118/Trajectory2Gym",
+   "g": "worlds",
+   "s": "shelf"
+  },
+  {
+   "id": "zai-org/ZCode",
+   "k": "repo",
+   "t": "ZCode",
+   "a": "zai-org",
+   "d": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+   "u": "https://github.com/zai-org/ZCode",
+   "g": "harness",
+   "s": "shelf"
+  },
+  {
+   "id": "Zhouyaner/EviSkill",
+   "k": "repo",
+   "t": "EviSkill",
+   "a": "Zhouyaner",
+   "d": "",
+   "u": "https://github.com/Zhouyaner/EviSkill",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "SakanaAI/AI-Scientist-v2",
+   "k": "repo",
+   "t": "AI-Scientist-v2",
+   "a": "SakanaAI",
+   "d": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+   "u": "https://github.com/SakanaAI/AI-Scientist-v2",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "areal-project/AReaL",
+   "k": "repo",
+   "t": "AReaL",
+   "a": "areal-project",
+   "d": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.",
+   "u": "https://github.com/areal-project/AReaL",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "jennyzzt/dgm",
+   "k": "repo",
+   "t": "dgm",
+   "a": "jennyzzt",
+   "d": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+   "u": "https://github.com/jennyzzt/dgm",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "SalesforceAIResearch/SRD",
+   "k": "repo",
+   "t": "SRD",
+   "a": "SalesforceAIResearch",
+   "d": "",
+   "u": "https://github.com/SalesforceAIResearch/SRD",
+   "g": "self",
+   "s": "shelf"
+  },
+  {
+   "id": "agentscope-ai/ReMe",
+   "k": "repo",
+   "t": "ReMe",
+   "a": "agentscope-ai",
+   "d": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
+   "u": "https://github.com/agentscope-ai/ReMe",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "SakanaAI/AI-Scientist-ICLR2025-Workshop-Experiment",
+   "k": "repo",
+   "t": "AI-Scientist-ICLR2025-Workshop-Experiment",
+   "a": "SakanaAI",
+   "d": "",
+   "u": "https://github.com/SakanaAI/AI-Scientist-ICLR2025-Workshop-Experiment",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "Shichun-Liu/Agent-Memory-Paper-List",
+   "k": "repo",
+   "t": "Agent-Memory-Paper-List",
+   "a": "Shichun-Liu",
+   "d": "The paper list of \"Memory in the Age of AI Agents: A Survey\"",
+   "u": "https://github.com/Shichun-Liu/Agent-Memory-Paper-List",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "IAAR-Shanghai/Awesome-AI-Memory",
+   "k": "repo",
+   "t": "Awesome-AI-Memory",
+   "a": "IAAR-Shanghai",
+   "d": "Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-native system…",
+   "u": "https://github.com/IAAR-Shanghai/Awesome-AI-Memory",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "FalkorDB/GraphRAG-SDK",
+   "k": "repo",
+   "t": "GraphRAG-SDK",
+   "a": "FalkorDB",
+   "d": "Build fast and accurate GenAI apps with GraphRAG SDK at scale",
+   "u": "https://github.com/FalkorDB/GraphRAG-SDK",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "OSU-NLP-Group/HippoRAG",
+   "k": "repo",
+   "t": "HippoRAG",
+   "a": "OSU-NLP-Group",
+   "d": "[NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long-term memory that enables LLMs to continuously integrate knowledge across external documents. RAG…",
+   "u": "https://github.com/OSU-NLP-Group/HippoRAG",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "wenhuchen/KB-Reasoning-Data",
+   "k": "repo",
+   "t": "KB-Reasoning-Data",
+   "a": "wenhuchen",
+   "d": "The FB15k and NELL-995 Dataset for NAACL18 paper \"Variational Knowledge Graph Reasoning\"",
+   "u": "https://github.com/wenhuchen/KB-Reasoning-Data",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "MIT-MI/MEM1",
+   "k": "repo",
+   "t": "MEM1",
+   "a": "MIT-MI",
+   "d": "MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents. Accepted at ICLR 2026; Best Paper Award at the NeurIPS 2025 MTI-LLM Workshop.",
+   "u": "https://github.com/MIT-MI/MEM1",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "wangyu-ustc/Mem-alpha",
+   "k": "repo",
+   "t": "Mem-alpha",
+   "a": "wangyu-ustc",
+   "d": "The official implementation of the paper \"Mem-α: Learning Memory Construction via Reinforcement Learning\"",
+   "u": "https://github.com/wangyu-ustc/Mem-alpha",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "BytedTsinghua-SIA/MemAgent",
+   "k": "repo",
+   "t": "MemAgent",
+   "a": "BytedTsinghua-SIA",
+   "d": "A MemAgent framework that can be extrapolated to 3.5M, along with a training framework for RL training of any agent workflow.",
+   "u": "https://github.com/BytedTsinghua-SIA/MemAgent",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "microsoft/Memora",
+   "k": "repo",
+   "t": "Memora",
+   "a": "microsoft",
+   "d": "Official code for the paper \"Memora: A Harmonic Memory Representation Balancing Abstraction and Specificity\"",
+   "u": "https://github.com/microsoft/Memora",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "TencentCloud/TencentDB-Agent-Memory",
+   "k": "repo",
+   "t": "TencentDB-Agent-Memory",
+   "a": "TencentCloud",
+   "d": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki…",
+   "u": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "DeepGraphLearning/ULTRA",
+   "k": "repo",
+   "t": "ULTRA",
+   "a": "DeepGraphLearning",
+   "d": "A foundation model for knowledge graph reasoning",
+   "u": "https://github.com/DeepGraphLearning/ULTRA",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "FalkorDB/FalkorDB",
+   "k": "repo",
+   "t": "FalkorDB",
+   "a": "FalkorDB",
+   "d": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM…",
+   "u": "https://github.com/FalkorDB/FalkorDB",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "MemPalace/mempalace",
+   "k": "repo",
+   "t": "mempalace",
+   "a": "MemPalace",
+   "d": "The best-benchmarked open-source AI memory system. And it's free.",
+   "u": "https://github.com/MemPalace/mempalace",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "google-research/envharness",
+   "k": "repo",
+   "t": "envharness",
+   "a": "google-research",
+   "d": "",
+   "u": "https://github.com/google-research/envharness",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "joonspk-research/generative_agents",
+   "k": "repo",
+   "t": "generative_agents",
+   "a": "joonspk-research",
+   "d": "Generative Agents: Interactive Simulacra of Human Behavior",
+   "u": "https://github.com/joonspk-research/generative_agents",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "MIT-MI/human_behavior_atlas",
+   "k": "repo",
+   "t": "human_behavior_atlas",
+   "a": "MIT-MI",
+   "d": "Official Code Repository for the ICLR 2026 Paper \"Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding\" & ICML 2026 Paper…",
+   "u": "https://github.com/MIT-MI/human_behavior_atlas",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "icip-cas/OmniBehavior",
+   "k": "repo",
+   "t": "OmniBehavior",
+   "a": "icip-cas",
+   "d": "[NeurIPS 2026] Code for \"Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior…",
+   "u": "https://github.com/icip-cas/OmniBehavior",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "M1chaelPeng/PerceptionRubrics",
+   "k": "repo",
+   "t": "PerceptionRubrics",
+   "a": "M1chaelPeng",
+   "d": "The code and data for \"PerceptionRubrics: Calibrating Multimodal Evaluation to Human Perception\" [ICML 2026]",
+   "u": "https://github.com/M1chaelPeng/PerceptionRubrics",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "SalesforceAIResearch/SCOPE-Persona-Framework",
+   "k": "repo",
+   "t": "SCOPE-Persona-Framework",
+   "a": "SalesforceAIResearch",
+   "d": "",
+   "u": "https://github.com/SalesforceAIResearch/SCOPE-Persona-Framework",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "hexo-ai/sia",
+   "k": "repo",
+   "t": "sia",
+   "a": "hexo-ai",
+   "d": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
+   "u": "https://github.com/hexo-ai/sia",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "tsinghua-fib-lab/agentsociety",
+   "k": "repo",
+   "t": "agentsociety",
+   "a": "tsinghua-fib-lab",
+   "d": "AgentSociety 2 is a modern, LLM-native agent simulation platform designed for social science research and experimental design. It provides a flexible framework for…",
+   "u": "https://github.com/tsinghua-fib-lab/agentsociety",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "agno-agi/agentos-docker-template",
+   "k": "repo",
+   "t": "agentos-docker-template",
+   "a": "agno-agi",
+   "d": "AgentOS Docker Template",
+   "u": "https://github.com/agno-agi/agentos-docker-template",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "agno-agi/context",
+   "k": "repo",
+   "t": "context",
+   "a": "agno-agi",
+   "d": "A self-hosted context manager. @context organizes your work into a private CRM and knowledge base and helps you stay on top of things.",
+   "u": "https://github.com/agno-agi/context",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "agno-agi/docs",
+   "k": "repo",
+   "t": "docs",
+   "a": "agno-agi",
+   "d": "Docs for Agno: build multi-agent systems that learn.",
+   "u": "https://github.com/agno-agi/docs",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "agno-agi/agno",
+   "k": "repo",
+   "t": "agno",
+   "a": "agno-agi",
+   "d": "The proactive agent platform",
+   "u": "https://github.com/agno-agi/agno",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "agno-agi/dash",
+   "k": "repo",
+   "t": "dash",
+   "a": "agno-agi",
+   "d": "A self-learning data agent built with systems engineering principles. It grounds answers in 6 layers of context and improves with every query.",
+   "u": "https://github.com/agno-agi/dash",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "Biwei-Huang/Causal-Discovery-from-Nonstationary-Heterogeneous-Data",
+   "k": "repo",
+   "t": "Causal-Discovery-from-Nonstationary-Heterogeneous-Data",
+   "a": "Biwei-Huang",
+   "d": "Causal Discovery from Nonstationary/Heterogeneous Data.",
+   "u": "https://github.com/Biwei-Huang/Causal-Discovery-from-Nonstationary-Heterogeneous-Data",
+   "g": "causal",
+   "s": "notes"
+  },
+  {
+   "id": "SalesforceAIResearch/agentforce-adlc",
+   "k": "repo",
+   "t": "agentforce-adlc",
+   "a": "SalesforceAIResearch",
+   "d": "Agent Development Life Cycle — Build, deploy, test, and optimize Agentforce agents using Claude Code skills and Agent Script DSL.",
+   "u": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "china-qijizhifeng/agentic-harness-engineering",
+   "k": "repo",
+   "t": "agentic-harness-engineering",
+   "a": "china-qijizhifeng",
+   "d": "Official AHE code — Agentic Harness Engineering: observability-driven automatic evolution of coding-agent harnesses (concurrent w/ meta-harness). NexAU-AHE reaches…",
+   "u": "https://github.com/china-qijizhifeng/agentic-harness-engineering",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "agentskills/agentskills",
+   "k": "repo",
+   "t": "agentskills",
+   "a": "agentskills",
+   "d": "Specification and documentation for Agent Skills",
+   "u": "https://github.com/agentskills/agentskills",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "LiberCoders/Claw-Anything",
+   "k": "repo",
+   "t": "Claw-Anything",
+   "a": "LiberCoders",
+   "d": "official implementation of \"Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to the User's Digital World\"",
+   "u": "https://github.com/LiberCoders/Claw-Anything",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "anthropics/cwc-long-running-agents",
+   "k": "repo",
+   "t": "cwc-long-running-agents",
+   "a": "anthropics",
+   "d": "",
+   "u": "https://github.com/anthropics/cwc-long-running-agents",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "harbor-framework/harbor",
+   "k": "repo",
+   "t": "harbor",
+   "a": "harbor-framework",
+   "d": "Framework for evaluating and improving agents",
+   "u": "https://github.com/harbor-framework/harbor",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "NousResearch/hermes-agent",
+   "k": "repo",
+   "t": "hermes-agent",
+   "a": "NousResearch",
+   "d": "The agent that grows with you",
+   "u": "https://github.com/NousResearch/hermes-agent",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "howdymary/hermes-agent-metaharness",
+   "k": "repo",
+   "t": "hermes-agent-metaharness",
+   "a": "howdymary",
+   "d": "An implementation of a Meta Harness for Hermes.",
+   "u": "https://github.com/howdymary/hermes-agent-metaharness",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "cobusgreyling/loop-engineering",
+   "k": "repo",
+   "t": "loop-engineering",
+   "a": "cobusgreyling",
+   "d": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and…",
+   "u": "https://github.com/cobusgreyling/loop-engineering",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "stanford-iris-lab/meta-harness",
+   "k": "repo",
+   "t": "meta-harness",
+   "a": "stanford-iris-lab",
+   "d": "Official code for Meta-Harness (2603.28052)",
+   "u": "https://github.com/stanford-iris-lab/meta-harness",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "stanford-iris-lab/meta-harness-tbench2-artifact",
+   "k": "repo",
+   "t": "meta-harness-tbench2-artifact",
+   "a": "stanford-iris-lab",
+   "d": "Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6)",
+   "u": "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "openclaw/openclaw",
+   "k": "repo",
+   "t": "openclaw",
+   "a": "openclaw",
+   "d": "The AI that really does things. Any OS. Any Platform. The lobster way.",
+   "u": "https://github.com/openclaw/openclaw",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "LeoYeAI/talewell",
+   "k": "repo",
+   "t": "talewell",
+   "a": "LeoYeAI",
+   "d": "Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).",
+   "u": "https://github.com/LeoYeAI/talewell",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "HKUDS/OpenHarness",
+   "k": "repo",
+   "t": "OpenHarness",
+   "a": "HKUDS",
+   "d": "\"OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!\"",
+   "u": "https://github.com/HKUDS/OpenHarness",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "wbopan/retro-harness",
+   "k": "repo",
+   "t": "retro-harness",
+   "a": "wbopan",
+   "d": "RHO: Evolving Agents in the Dark — Retrospective Harness Optimization via Self-Preference. Improving LLM agents from unlabeled past trajectories (arXiv:2606.05922).",
+   "u": "https://github.com/wbopan/retro-harness",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "swarmclawai/swarmclaw",
+   "k": "repo",
+   "t": "swarmclaw",
+   "a": "swarmclawai",
+   "d": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegation, and 23+ LLM providers…",
+   "u": "https://github.com/swarmclawai/swarmclaw",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "AgriciDaniel/claude-obsidian",
+   "k": "repo",
+   "t": "claude-obsidian",
+   "a": "AgriciDaniel",
+   "d": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown…",
+   "u": "https://github.com/AgriciDaniel/claude-obsidian",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "stanfordnlp/dspy",
+   "k": "repo",
+   "t": "dspy",
+   "a": "stanfordnlp",
+   "d": "DSPy: The framework for programming—not prompting—language models",
+   "u": "https://github.com/stanfordnlp/dspy",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "xai-org/grok-build",
+   "k": "repo",
+   "t": "grok-build",
+   "a": "xai-org",
+   "d": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
+   "u": "https://github.com/xai-org/grok-build",
+   "g": "harness",
+   "s": "notes"
+  },
+  {
+   "id": "vibrantlabsai/ragas",
+   "k": "repo",
+   "t": "ragas",
+   "a": "vibrantlabsai",
+   "d": "Supercharge Your LLM Application Evaluations",
+   "u": "https://github.com/vibrantlabsai/ragas",
+   "g": "tools",
+   "s": "notes"
+  },
+  {
+   "id": "NicoBleh/secure-llm-wiki",
+   "k": "repo",
+   "t": "secure-llm-wiki",
+   "a": "NicoBleh",
+   "d": "A persistent LLM-maintained wiki hardened against indirect prompt injection",
+   "u": "https://github.com/NicoBleh/secure-llm-wiki",
+   "g": "memory",
+   "s": "notes"
+  },
+  {
+   "id": "imbue-ai/darwinian_evolver",
+   "k": "repo",
+   "t": "darwinian_evolver",
+   "a": "imbue-ai",
+   "d": "Framework for evolving code and prompts inspired by Darwinian evolution",
+   "u": "https://github.com/imbue-ai/darwinian_evolver",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "gepa-ai/gepa",
+   "k": "repo",
+   "t": "gepa",
+   "a": "gepa-ai",
+   "d": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
+   "u": "https://github.com/gepa-ai/gepa",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "algorithmicsuperintelligence/openevolve",
+   "k": "repo",
+   "t": "openevolve",
+   "a": "algorithmicsuperintelligence",
+   "d": "Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score",
+   "u": "https://github.com/algorithmicsuperintelligence/openevolve",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "open-tinker/OpenTinker",
+   "k": "repo",
+   "t": "OpenTinker",
+   "a": "open-tinker",
+   "d": "OpenTinker is an RL-as-a-Service infrastructure for foundation models",
+   "u": "https://github.com/open-tinker/OpenTinker",
+   "g": "self",
+   "s": "notes"
+  },
+  {
+   "id": "dfy37/lifesim",
+   "k": "repo",
+   "t": "lifesim",
+   "a": "dfy37",
+   "d": "",
+   "u": "https://github.com/dfy37/lifesim",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "ruc-datalab/EvoOntology",
+   "k": "repo",
+   "t": "EvoOntology",
+   "a": "ruc-datalab",
+   "d": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents EvoOntology插件为Claude Code/Codex 建立&进化本体层",
+   "u": "https://github.com/ruc-datalab/EvoOntology",
+   "g": "retrieval",
+   "s": "notes"
+  },
+  {
+   "id": "hf:Nemotron-Personas-USA",
+   "k": "data",
+   "t": "Nemotron-Personas-USA",
+   "a": "nvidia",
+   "d": "Synthetic persona dataset on Hugging Face.",
+   "u": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-USA",
+   "g": "worlds",
+   "s": "notes"
+  },
+  {
+   "id": "hf:Nemotron-Personas-India",
+   "k": "data",
+   "t": "Nemotron-Personas-India",
+   "a": "nvidia",
+   "d": "Synthetic persona dataset on Hugging Face.",
+   "u": "https://huggingface.co/datasets/nvidia/Nemotron-Personas-India",
+   "g": "worlds",
+   "s": "notes"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c0",
+   "t": "Agent = model + scaffold"
+  },
+  {
+   "id": "c1",
+   "t": "Dual-graph scaffolding"
+  },
+  {
+   "id": "c2",
+   "t": "Held-out separation"
+  },
+  {
+   "id": "c3",
+   "t": "Beta-binomial memory credit"
+  },
+  {
+   "id": "c4",
+   "t": "Context compaction"
+  },
+  {
+   "id": "c5",
+   "t": "Replay before rollout"
+  },
+  {
+   "id": "c6",
+   "t": "Causal regime discovery"
+  },
+  {
+   "id": "c7",
+   "t": "Contrastive memory induction"
+  },
+  {
+   "id": "c8",
+   "t": "Graph-RAG and relational memory"
+  },
+  {
+   "id": "c9",
+   "t": "Hippocampal indexing"
+  },
+  {
+   "id": "c10",
+   "t": "Auto-research loops"
+  },
+  {
+   "id": "c11",
+   "t": "Agent societies and environments"
+  },
+  {
+   "id": "c12",
+   "t": "Prompt drift and forgetting"
+  }
+ ],
+ "links": [
+  [
+   "2304.03442",
+   "joonspk-research/generative_agents",
+   "code"
+  ],
+  [
+   "2310.04562",
+   "DeepGraphLearning/ULTRA",
+   "code"
+  ],
+  [
+   "2312.03664",
+   "google-deepmind/concordia",
+   "code"
+  ],
+  [
+   "2507.08892",
+   "google-deepmind/concordia",
+   "code"
+  ],
+  [
+   "2502.08691",
+   "tsinghua-fib-lab/agentsociety",
+   "code"
+  ],
+  [
+   "2504.08066",
+   "SakanaAI/AI-Scientist-v2",
+   "code"
+  ],
+  [
+   "2505.22954",
+   "jennyzzt/dgm",
+   "code"
+  ],
+  [
+   "2505.22954",
+   "imbue-ai/darwinian_evolver",
+   "code"
+  ],
+  [
+   "2507.19457",
+   "gepa-ai/gepa",
+   "code"
+  ],
+  [
+   "2508.06433",
+   "zjunlp/MemP",
+   "code"
+  ],
+  [
+   "2509.25911",
+   "wangyu-ustc/Mem-alpha",
+   "code"
+  ],
+  [
+   "2510.04899",
+   "MIT-MI/human_behavior_atlas",
+   "code"
+  ],
+  [
+   "2602.10635",
+   "MIT-MI/human_behavior_atlas",
+   "code"
+  ],
+  [
+   "2511.02805",
+   "icip-cas/MemSearcher",
+   "code"
+  ],
+  [
+   "2512.10696",
+   "agentscope-ai/ReMe",
+   "code"
+  ],
+  [
+   "2512.13564",
+   "Shichun-Liu/Agent-Memory-Paper-List",
+   "code"
+  ],
+  [
+   "2601.02553",
+   "aiming-lab/SimpleMem",
+   "code"
+  ],
+  [
+   "2601.07110",
+   "SalesforceAIResearch/SCOPE-Persona-Framework",
+   "code"
+  ],
+  [
+   "2602.03315",
+   "microsoft/Memora",
+   "code"
+  ],
+  [
+   "2603.12152",
+   "dfy37/lifesim",
+   "code"
+  ],
+  [
+   "2603.28052",
+   "stanford-iris-lab/meta-harness",
+   "code"
+  ],
+  [
+   "2603.28052",
+   "stanford-iris-lab/meta-harness-tbench2-artifact",
+   "code"
+  ],
+  [
+   "2604.08362",
+   "icip-cas/OmniBehavior",
+   "code"
+  ],
+  [
+   "2604.25850",
+   "china-qijizhifeng/agentic-harness-engineering",
+   "code"
+  ],
+  [
+   "2605.26086",
+   "LiberCoders/Claw-Anything",
+   "code"
+  ],
+  [
+   "2605.27276",
+   "hexo-ai/sia",
+   "code"
+  ],
+  [
+   "2606.01779",
+   "mingju-c/HarnessForge",
+   "code"
+  ],
+  [
+   "2606.05922",
+   "wbopan/retro-harness",
+   "code"
+  ],
+  [
+   "2606.13662",
+   "THU-Team-Eureka/EurekAgent",
+   "code"
+  ],
+  [
+   "2606.28322",
+   "M1chaelPeng/PerceptionRubrics",
+   "code"
+  ],
+  [
+   "2607.01120",
+   "areal-project/AReaL",
+   "code"
+  ],
+  [
+   "2608.19880",
+   "google-research/envharness",
+   "code"
+  ],
+  [
+   "2609.15779",
+   "ruc-datalab/EvoOntology",
+   "code"
+  ],
+  [
+   "2609.24972",
+   "google-research/rrsi",
+   "code"
+  ],
+  [
+   "2610.08077",
+   "SalesforceAIResearch/SRD",
+   "code"
+  ],
+  [
+   "2202.02195",
+   "microsoft/causica",
+   "code"
+  ],
+  [
+   "2210.14706",
+   "microsoft/causica",
+   "code"
+  ],
+  [
+   "2311.01412",
+   "ckassaad/causal_discovery_for_time_series",
+   "code"
+  ],
+  [
+   "c0",
+   "2607.13104",
+   "idea"
+  ],
+  [
+   "c1",
+   "2603.28052",
+   "idea"
+  ],
+  [
+   "c2",
+   "2609.20519",
+   "idea"
+  ],
+  [
+   "c2",
+   "2603.28052",
+   "idea"
+  ],
+  [
+   "c2",
+   "2609.24972",
+   "idea"
+  ],
+  [
+   "c2",
+   "2609.15779",
+   "idea"
+  ],
+  [
+   "c3",
+   "2512.13564",
+   "idea"
+  ],
+  [
+   "c4",
+   "2609.20519",
+   "idea"
+  ],
+  [
+   "c4",
+   "2601.02553",
+   "idea"
+  ],
+  [
+   "c5",
+   "2609.14858",
+   "idea"
+  ],
+  [
+   "c6",
+   "2311.01412",
+   "idea"
+  ],
+  [
+   "c6",
+   "doi:10.1038/s41746-026-02871-4",
+   "idea"
+  ],
+  [
+   "c7",
+   "2512.13564",
+   "idea"
+  ],
+  [
+   "c8",
+   "2510.16392",
+   "idea"
+  ],
+  [
+   "c8",
+   "FalkorDB/GraphRAG-SDK",
+   "idea"
+  ],
+  [
+   "c8",
+   "2508.02435",
+   "idea"
+  ],
+  [
+   "c9",
+   "OSU-NLP-Group/HippoRAG",
+   "idea"
+  ],
+  [
+   "c10",
+   "2609.20519",
+   "idea"
+  ],
+  [
+   "c10",
+   "2505.22954",
+   "idea"
+  ],
+  [
+   "c10",
+   "2608.19880",
+   "idea"
+  ],
+  [
+   "c11",
+   "2606.12191",
+   "idea"
+  ],
+  [
+   "c11",
+   "2502.08691",
+   "idea"
+  ],
+  [
+   "c11",
+   "2312.03664",
+   "idea"
+  ],
+  [
+   "c11",
+   "joonspk-research/generative_agents",
+   "idea"
+  ],
+  [
+   "c11",
+   "MIT-MI/human_behavior_atlas",
+   "idea"
+  ],
+  [
+   "c12",
+   "2605.28705",
+   "idea"
+  ],
+  [
+   "c12",
+   "2607.07847",
+   "idea"
+  ],
+  [
+   "c12",
+   "2601.04170",
+   "idea"
+  ],
+  [
+   "c12",
+   "2601.02553",
+   "idea"
+  ],
+  [
+   "c12",
+   "2602.22680",
+   "idea"
+  ],
+  [
+   "c12",
+   "2507.19457",
+   "idea"
+  ]
+ ]
+}

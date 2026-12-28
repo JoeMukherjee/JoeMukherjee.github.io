@@ -103,10 +103,10 @@ function buildShip() {
 
 export async function startSea(canvas, { reduced = false, forceWebGL = false, onDepth = () => {} } = {}) {
   const small = Math.min(innerWidth, innerHeight) < 600;
-  const renderer = new T.WebGPURenderer({ canvas, alpha: true, antialias: !small, forceWebGL, powerPreference: 'high-performance' });
+  const renderer = new T.WebGPURenderer({ canvas, alpha: true, antialias: true, forceWebGL, powerPreference: 'high-performance' });
   await renderer.init();
   const gpu = !!renderer.backend.isWebGPUBackend;
-  const N = gpu ? (small ? 36000 : 96000) : (small ? 14000 : 34000);
+  const N = gpu ? (small ? 20000 : 96000) : (small ? 9000 : 34000);
   let dpr = Math.min(devicePixelRatio || 1, small ? 1.5 : 1.35);
   renderer.setClearColor(0x000000, 0);
 
@@ -225,7 +225,7 @@ export async function startSea(canvas, { reduced = false, forceWebGL = false, on
   const works = buildWorks(T, cam, { small });
   const S = { acts: null, water: null, dive: 0, form: -1, covered: false, side: 0 }, ptr = { x: 0, y: 0, sx: 0, sy: 0, e: 0 };
   let w = 0, hgt = 0, narrow = false;
-  const resize = () => { w = innerWidth; hgt = innerHeight; narrow = w / hgt < .85; renderer.setPixelRatio(dpr); renderer.setSize(w, hgt, false); cam.aspect = w / hgt; cam.fov = narrow ? 62 : 50; cam.updateProjectionMatrix(); scl.value = narrow ? .5 : Math.min(1, .62 + cam.aspect * .22); };
+  const resize = () => { w = innerWidth; hgt = small ? canvas.clientHeight || innerHeight : innerHeight; narrow = w / hgt < .85; renderer.setPixelRatio(dpr); renderer.setSize(w, hgt, false); cam.aspect = w / hgt; cam.fov = narrow ? 62 : 50; cam.updateProjectionMatrix(); scl.value = narrow ? .5 : Math.min(1, .62 + cam.aspect * .22); };
   resize(); let lastW = innerWidth; addEventListener('resize', () => { if (small && innerWidth === lastW) return; lastW = innerWidth; resize(); dirty = true; });
   addEventListener('pointermove', e => { ptr.x = e.clientX / w * 2 - 1; ptr.y = 1 - e.clientY / hgt * 2; ptr.e = 1; }, { passive: true });
   let t = reduced ? 3 : 0, last = performance.now(), dirty = true, slow = 0, frames = 0, wasUnder = null, shipX = 0, run = true, spare = 3;
@@ -259,14 +259,14 @@ export async function startSea(canvas, { reduced = false, forceWebGL = false, on
     if (sub) {
       for (let i = 0; i < 5; i++) { const want = S.form === i && (gpu || loaded === i) ? 1 : 0; cur[i] += (want - cur[i]) * (reduced ? 1 : .09); W[i].value = cur[i]; }
       if (shared && S.form >= 0 && loaded !== S.form && (reduced || cur[loaded] < .06)) { cur.fill(0); shared.value.array.set(shapes[S.form]); shared.value.needsUpdate = true; loaded = S.form; if (reduced) { cur[loaded] = 1; dirty = true; } W.forEach((u, i) => { u.value = cur[i]; }); }
-      off.value.set(narrow ? 0 : S.side * 4.6 * Math.min(1.25, cam.aspect / 1.7), narrow ? (S.form === 0 ? 3.6 : -1.8) : 0, 0);
+      off.value.set(narrow ? 0 : S.side * 4.6 * Math.min(1.25, cam.aspect / 1.7), narrow ? (S.form === 0 ? 5.2 : -1.8) : 0, 0);
       snap.value = reduced ? 1 : 0; push.value = reduced ? 0 : ptr.e;
       const f = Math.tan(cam.fov * Math.PI / 360); rayD.value.set(ptr.x * f * cam.aspect, ptr.y * f, -1).normalize();
       renderer.compute(step);
     }
     if (S.water) works.water.value.setRGB(S.water[0] / 255, S.water[1] / 255, S.water[2] / 255, T.SRGBColorSpace);
     cam.updateMatrixWorld(true); works.update(sub ? S.acts : null, t, { narrow, w, h: hgt, ptr, still: reduced });
-    uQuiet.value += ((works.on ? .3 : 1) - uQuiet.value) * (reduced ? 1 : .05);
+    uQuiet.value += ((works.on ? .3 : small ? .55 : 1) - uQuiet.value) * (reduced ? 1 : .05);
     renderer.render(scene, cam);
     // step the resolution down if the machine cannot keep up
     if (!reduced && ++frames > 90) { slow = d > .024 ? slow + 1 : Math.max(0, slow - .5); if (slow > 45 && dpr > .75) { dpr = Math.max(.75, dpr * .82); slow = 0; frames = 0; resize(); } }

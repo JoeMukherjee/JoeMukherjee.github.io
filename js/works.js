@@ -44,7 +44,7 @@ export function buildWorks(T, cam, { small }) {
     // the look-alike: moored to nothing
     const buoy = new T.Group(), hull = new T.Mesh(ball(.62), glass('#ff8fc0')), core = new T.Mesh(ball(.27), solid('#ff4f7e')); buoy.add(hull, core); g.add(buoy); const thread = inst(g, cyl, 9);
     const a = tag(), b = tag(), c = tag('gold'), m = tag('hot'), lag = tag('gold'); a.text('deadline pressure'); b.text('lower heart-rate variability'); c.text('cortisol'); const w = (o, v) => o.localToWorld(tmp.copy(v)).clone();
-    return { g, dx: .3, tags: [a, b, c, m, lag], up(p, t) {
+    return { g, dx: .3, tags: small ? [lag, c, a, b, m] : [a, b, c, m, lag], up(p, t) {
       const pull = ease(.5, .74, p), s = 1.28 - .4 * pull, rise = ease(.2, .4, p), bob = Math.sin(t * .8) * .09;
       Lf.position.set(-s * 2.2, .75 - .45 * pull + bob, 0); Lf.rotation.set(0, .2, .09 * (1 - pull * .6)); Rt.position.set(s * 2.2, -.55 + .35 * pull - bob, 0); Rt.rotation.set(0, -.24, -.08 * (1 - pull * .6)); g.rotation.set(.34, -.26 + p * .3 + Math.sin(t * .3) * .03, 0); isle.position.set(0, -5.4 + 5 * rise + bob * .6, .5); isle.rotation.y = .4 + p; isle.scale.setScalar(.35 + .65 * rise); g.updateMatrixWorld(true);
       const loc = (o, v) => g.worldToLocal(w(o, v)), PL = sides[0][1].map(v => loc(Lf, v)), PR = sides[1][1].map(v => loc(Rt, v)), M = isle.position.clone(); M.y += .42;
@@ -53,7 +53,7 @@ export function buildWorks(T, cam, { small }) {
       const away = ease(.44, .86, p), hot = 1 - ease(.36, .52, p); buoy.position.set(-.35 + away * 1.9, 3 + away * 3.6 + Math.sin(t * .9) * .12, 1.1 - away * 5); buoy.rotation.y = t * .5; hull.scale.setScalar(1 + .04 * Math.sin(t * 2.4));
       const to = M.clone(); to.y += .7; for (let i = 0; i < 9; i++) { const u0 = i / 9, on = hot * rise > u0 * .9 + .05; if (on) rod(thread, i, to.clone().lerp(buoy.position, .16 + u0 * .7), to.clone().lerp(buoy.position, .16 + u0 * .7 + .045), .035); else put(thread, i, 0, 0, 0, 0); thread.setColorAt(i, col('#ff4f7e')); } flush(thread);
       const path = [PL[0], PL[1], PL[2], br(.25), M.clone().setY(M.y + .15), br(.75), PR[2], PR[1], PR[0]], q = Math.min(1, Math.max(0, (p - .58) / .32)) * 8, i = Math.min(7, Math.floor(q)); walker.visible = halo.visible = p > .55; walker.position.copy(path[i]).lerp(path[i + 1], q - i); walker.position.y += Math.sin((q - i) * Math.PI) * .3 + .12; halo.position.copy(walker.position); halo.scale.setScalar(1 + .15 * Math.sin(t * 4));
-      a.at.copy(PL[0]).y += .7; b.at.copy(PR[0]).y -= 1.15; b.on = 1; a.on = !(p > .6 && q < 3.2); c.at.copy(isle.position); c.at.y -= 2.1; c.on = rise > .7; m.text(away > .3 ? 'market volatility: no path' : 'market volatility: sounds like stress'); m.at.copy(buoy.position).y += 1; m.on = p > .06 && away < .9; lag.text(q < 4 ? 'about 12 hours later' : 'about 2 hours after that'); lag.at.copy(walker.position).y += .85; lag.on = q > 1.2 && q < 7.6;
+      a.at.copy(PL[0]).y += .7; b.at.copy(PR[0]).y -= 1.15; b.on = 1; a.on = !(p > .6 && q < 3.2); c.at.copy(isle.position); c.at.y -= 2.1; c.on = rise > .7; m.text(away > .3 ? 'market volatility: no path' : small ? 'market volatility' : 'market volatility: sounds like stress'); m.at.copy(buoy.position).y += 1; m.on = p > .06 && away < .9; lag.text(q < 4 ? 'about 12 hours later' : 'about 2 hours after that'); lag.at.copy(walker.position).y += .85; lag.on = q > 1.2 && q < 7.6;
     } };
   }
 
@@ -79,7 +79,7 @@ export function buildWorks(T, cam, { small }) {
     const E = [...true1.map(([a, b], i) => ({ a, b, ok: true, r: [0, 0, 1, 1, 2, 2, 1, 2][i] })), ...lie.map(([a, b], i) => ({ a, b, ok: false, r: [0, 1, 2, 0, 1, 0, 0, 1, 2, 0, 0, 1][i] }))];
     const node = inst(g, ball(), 9), rods = inst(g, cyl, E.length), tips = inst(g, new T.CylinderGeometry(0, 1, 1, 10), E.length), M = 18, gear = inst(g, new T.BoxGeometry(1, 1, 1), M * 2), ring = new T.Mesh(new T.TorusGeometry(4.55, .07, 10, small ? 60 : 110), glow('#eefaf0')), sheet = new T.Mesh(new T.CylinderGeometry(4.5, 4.5, .02, 60), glass('#8fe3d6')); ring.rotation.x = Math.PI / 2; g.add(ring, sheet); P.forEach((v, i) => { put(node, i, v.x, v.y, v.z, .44); node.setColorAt(i, col('#eefaf0')); }); flush(node);
     const A = tag('gold'), B = tag(), names = [[0, 'Slack pings', .8], [3, 'constant switching', -.85], [7, 'lost focus', -.85]].map(([i, s, d]) => { const x = tag(); x.text(s); x.at.copy(P[i]).y += d; return x; });
-    return { g, dy: .3, tags: [A, B, ...names], up(p, t) {
+    return { g, dy: .3, tags: small ? [A, ...names, B] : [A, B, ...names], up(p, t) {
       const gp = Math.min(2.999, Math.max(0, p) * 3.12), r = Math.floor(gp), q = gp - r, sweep = ease(.32, .78, q), y = 4 - 8 * sweep; g.rotation.set(.3, -.5 + p * 1.5 + t * .05, 0);
       E.forEach((e, i) => { const a = P[e.a], b = P[e.b], my = (a.y + b.y) / 2; let grow = 0, v = -1; if (e.r < r) { grow = 1; v = 2; } else if (e.r === r) { grow = ease(.02 + i % 7 * .025, .16 + i % 7 * .025, q); v = (my - y) / 1.6; if (sweep <= 0) v = -1; } const win = e.ok && v > 0, fall = !e.ok && v > 0 ? Math.min(1, v / 1.9) : 0;
         const A0 = a.clone(), B0 = b.clone(); if (fall) { for (const k of [A0, B0]) { k.y -= fall * fall * 6; k.x *= 1 + fall * .5; k.z *= 1 + fall * .5; } A0.y -= fall * 1.4; } const vis = grow * (1 - ease(.6, 1, fall)); if (vis < .01) { put(rods, i, 0, 0, 0, 0); put(tips, i, 0, 0, 0, 0); } else { const dir = B0.clone().sub(A0).normalize(), s = A0.clone().addScaledVector(dir, .42), n = B0.clone().addScaledVector(dir, -.72); rod(rods, i, s, n, (win ? .1 : .05) * vis, grow); const h = s.clone().lerp(n, grow); rod(tips, i, h, h.clone().addScaledVector(dir, .34), (win ? .24 : .15) * vis); } const c = col(win ? '#ffcf4a' : fall ? '#7d3355' : '#ff6fb2'); rods.setColorAt(i, c); tips.setColorAt(i, c); }); flush(rods, tips);
@@ -184,7 +184,7 @@ export function buildWorks(T, cam, { small }) {
         // script
         let sx = a.x, sy = a.y - .95 + (gy.y - a.y + .95) * fall, szz = a.z + .12, ss = write, sr = Math.sin(t * .8 + i) * .22; if (!isBad) { sy += (r.y - gy.y) * pass; ss *= 1 + pass * .12; } else if (bad) { sx += away * .55 - shut * .3; sy += -shut * .75 - away * (small ? 1.5 : 2.3); szz += shut * 1.7 + away * .7; sr += away * 2.2; ss *= 1 - .12 * shut; if (shut < 1) sx += Math.sin(t * 40) * .04 * bad * (1 - shut); }
         put(page, i, sx, sy, szz, ss, 0, sr, 0); const s2 = Math.sin(sr), c2 = Math.cos(sr); for (let k = 0; k < 6; k++) { const typed = Math.min(1, Math.max(0, write * 7 - k)), wd = WID[k] * typed * ss, lx = (-.28 + IND[k]) * ss + wd / 2, active = lit && run < 1 && Math.floor(t * 7 + i * 2) % 6 === k, ran = lit && run * 6 > k; put(code, i * 6 + k, sx + lx * c2 + .035 * s2, sy + (.3 - k * .12) * ss, szz - lx * s2 + .035 * c2, typed ? [wd, ss, ss] : 0, 0, sr, 0); code.setColorAt(i * 6 + k, col(isBad && look > .5 ? (k === 2 || k === 3 || hot > .5 ? '#ff5a45' : '#d9f3ea') : active ? '#ffffff' : ran ? c : k % 3 ? '#8fe3d6' : '#ffcf4a')); }
-        if (isBad) { cell.visible = shut > .01; cell.position.set(sx, sy, szz); cell.rotation.set(t * .2 * shut, t * .35, 0); cell.scale.setScalar(2.1 - 1.2 * shut); cage.forEach((o, k) => o.scale.setScalar(1 + (1 - shut) * k * .12)); no.at.set(sx, sy - 1.2, szz); no.on = shut > .6; }
+        if (isBad) { cell.visible = shut > .01; cell.position.set(sx, sy, szz); cell.rotation.set(t * .2 * shut, t * .35, 0); cell.scale.setScalar(small ? 1.5 - .6 * shut : 2.1 - 1.2 * shut); cage.forEach((o, k) => o.scale.setScalar(1 + (1 - shut) * k * .12)); no.at.set(sx, sy - 1.2, szz); no.on = shut > .6; }
       }
       flush(halos, step5, hull, visor, eye, collar, foot, jet, ...tools, beam, scan, lens, rim, post, floor, page, code);
       say.text(LINES.find(l => p < l[0])[1]); say.at.set(0, TOP.y + 2.1, 0); say.on = 1;
@@ -193,7 +193,28 @@ export function buildWorks(T, cam, { small }) {
 
   const all = [islands(), race(), lab(), feed(), thali(), conductor()]; [1.02, 1.1, 1.02, 1.08, 1.06, 1.16].forEach((k, i) => { all[i].k = k; }); all.forEach(s => { s.g.visible = false; stage.add(s.g); });
   const v = V(0, 0, 0); let shown = false;
+  // phones: each scene is fitted into the free space above (or beside) its text. [half width, lowest y, highest y]
+  const FIT = [[6.2, -4.6, 5.2], [6.4, -6.2, 5.2], [5.4, -6.4, 4.9], [5.6, -4.2, 4.2], [5.2, -4.4, 5.4], [6.1, -5.4, 6.1]];
+  function phone(acts, t, w, h) {
+    const px = 2 * Math.tan(cam.fov * Math.PI / 360) * 16 / h; let any = false; stage.position.set(0, 0, -16); stage.scale.setScalar(1); stage.rotation.set(0, 0, 0);
+    all.forEach((s, i) => {
+      const a = acts?.[i], r = a?.[2], on = !!r && r.y1 > -60 && r.y0 < h + 20; s.g.visible = on; if (!on) { if (shown) s.tags.forEach(x => { x.e.style.opacity = 0; }); return; } any = true;
+      const [fw, lo, hi] = FIT[i], k = Math.min((r.x1 - r.x0) / (2 * fw), (r.y1 - r.y0) / (hi - lo)) * px; s.g.scale.setScalar(k); s.g.position.set(((r.x0 + r.x1) / 2 - w / 2) * px, (h / 2 - (r.y0 + r.y1) / 2) * px - (lo + hi) / 2 * k, 0);
+      s.g.updateMatrixWorld(true); s.up(Math.min(1, Math.max(0, a[0])), t); s.g.updateMatrixWorld(true);
+      // labels in order of importance: each one steps aside for those before it, or sits this moment out
+      const taken = []; s.tags.forEach(x => {
+        let show = x.on && Math.abs(a[1]) < .3; const bw = x.e.offsetWidth / 2 + 3, bh = x.e.offsetHeight / 2 + 3;
+        if (show) {
+          v.copy(x.at).applyMatrix4(s.g.matrixWorld).project(cam); const X = Math.min(r.x1 - bw - 5, Math.max(r.x0 + bw + 5, (v.x + 1) / 2 * w)), Y0 = Math.min(r.y1 - bh, Math.max(r.y0 + bh, (1 - v.y) / 2 * h)), free = y => y - bh >= r.y0 - 2 && y + bh <= r.y1 + 2 && !taken.some(b => X - bw < b[2] && X + bw > b[0] && y - bh < b[3] && y + bh > b[1]);
+          let Y = null; for (const d of [0, -8, 8, -16, 16, -24, 24, -32, 32, -40, 40]) if (free(Y0 + d)) { Y = Y0 + d; break; }
+          if (Y === null) show = false; else { taken.push([X - bw, Y - bh, X + bw, Y + bh]); const was = x.e._d ?? 0, d = x.e.style.opacity === '1' && !still_ ? was + (Y - Y0 - was) * .18 : Y - Y0; x.e._d = d; x.e.style.transform = `translate(${X.toFixed(1)}px,${(Y0 + d).toFixed(1)}px) translate(-50%,-50%)`; }
+        } x.e.style.opacity = show ? 1 : 0;
+      });
+    }); shown = any; return any;
+  }
+  let still_ = false;
   return { water, get on() { return shown; }, update(acts, t, { narrow, w, h, ptr, still }) {
+    if (acts ? acts[0]?.[2] : small) { still_ = still; return phone(acts, t, w, h); }
     const S = narrow ? .5 : Math.min(1, .3 + cam.aspect * .42) * .84, unit = 2 * Math.tan(cam.fov * Math.PI / 360) * 16; let any = false; stage.position.set(narrow ? 0 : 3.9 * Math.min(1.1, cam.aspect / 1.78), narrow ? 3.8 : -.1, -16); stage.scale.setScalar(S); stage.rotation.set(still ? 0 : -ptr.sy * .1, still ? 0 : ptr.sx * .16, 0);
     all.forEach((s, i) => { const a = acts?.[i], on = !!a && Math.abs(a[1]) < 1.15; s.g.visible = on; if (!on) { if (shown) s.tags.forEach(x => { x.e.style.opacity = 0; }); return; } any = true; s.g.scale.setScalar(s.k); s.g.position.set(narrow ? 0 : s.dx || 0, -a[1] * unit / S + (s.dy || 0), 0); s.g.updateMatrixWorld(true); s.up(Math.min(1, Math.max(0, a[0])), t); s.g.updateMatrixWorld(true);
       s.tags.forEach(x => { v.copy(x.at).applyMatrix4(s.g.matrixWorld).project(cam); const px = Math.min(w - x.e.offsetWidth / 2 - 10, Math.max(x.e.offsetWidth / 2 + 10, (v.x + 1) / 2 * w)); x.e.style.opacity = x.on && Math.abs(a[1]) < .35 ? 1 : 0; x.e.style.transform = `translate(${px.toFixed(1)}px,${((1 - v.y) / 2 * h).toFixed(1)}px) translate(-50%,-50%)`; }); }); shown = any; return any;

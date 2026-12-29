@@ -110,18 +110,41 @@
   <div class="deep lead" data-form="1">
     <div class="col wide">
       <h2>Multimodal Decision Lakehouse</h2>
-      <p>An ongoing research project on Databricks. When a decision can be automated, when is it worth paying for another look? And can the automatic yeses be kept under a stated error rate?</p>
+      <p>A research project on Databricks. When a decision can be automated, when is it worth paying for another look? And can the automatic yeses be kept under a stated error rate?</p>
     </div>
   </div>
   <div class="sheet chart">
     <canvas class="isobaths" data-seed="7" aria-hidden="true"></canvas>
-    <p class="notice">Research in progress. Evaluation on public real-world datasets is under way, and the results will go here when they are in, whichever way they point.</p>
+    <div class="results">
+      <h3>The test failed on all three datasets</h3>
+      <p>The rule I tested decides case by case which evidence to buy. To pass, it had to cost clearly less than buying nothing, buying everything, and buying only when the score is unsure, with the bad rate among automatic approvals under a set limit. I fixed that bar before fitting a model on each dataset. The rule never clearly beat buying only when unsure.</p>
+      <h4>Cost of the rule, against buying only when unsure</h4>
+      <ol>
+        <li><div><a href="https://zenodo.org/records/11295916">LendingClub</a><span>112,826 loans, numbers and borrower-written text</span></div>
+          <div class="ci" aria-hidden="true" style="--a:9.4%;--b:52.9%;--m:31.2%"><i></i><b></b></div>
+          <p><b>2.7% dearer</b> &minus;9.2% to +3.9%</p></li>
+        <li><div><a href="https://archive.ics.uci.edu/dataset/350">UCI credit default</a><span>30,000 cardholders, numbers only</span></div>
+          <div class="ci" aria-hidden="true" style="--a:37.1%;--b:45.3%;--m:41.2%"><i></i><b></b></div>
+          <p><b>0.4% cheaper</b> &minus;0.9% to +1.6%</p></li>
+        <li><div><a href="https://github.com/amazon-science/spot-diff">VisA</a><span>10,821 photographs of products, some defective</span></div>
+          <div class="ci" aria-hidden="true" style="--a:25.6%;--b:91.4%;--m:58.7%"><i></i><b></b></div>
+          <p><b>5.6% cheaper</b> &minus;4.3% to +15.4%</p></li>
+      </ol>
+      <p class="axis" aria-hidden="true"><span>dearer</span><span>same cost</span><span>cheaper</span></p>
+      <p class="small">Dot: average of 30 splits. Bar: 95% interval, as a share of the other rule&rsquo;s cost; plus means cheaper. All three cross zero, so none counts as a win.</p>
+      <dl>
+        <div><dt>Better models didn&rsquo;t rescue it</dt><dd>I repeated the test on both credit datasets with TabPFN v2, TabICLv2, TabDPT 1.3, Kumo-Tabular small, FT-Transformer, TabM, RealMLP, XGBoost, CatBoost, LightGBM with and without graph features, and logistic regression. It failed with all twelve. On newer loans I hadn&rsquo;t analysed before, none of the others clearly beat logistic regression on money.</dd></div>
+        <div><dt>Nor did causal discovery</dt><dd>PC, GES, DirectLiNGAM and NOTEARS mostly found the obvious links, such as credit score and debt to default. Keeping only the variables they pointed at saved no evidence fees. Whether it held up better on later or shifted data depended on the model: yes with XGBoost, no with LightGBM.</dd></div>
+        <div><dt>What did work</dt><dd>The certified error limit did its job. At the main setting the rule went over it in 5, 0 and 0 of 30 splits, where up to 6 were allowed. The rule also cost less than buying everything on the card data (0.7%) and on VisA (6.6%), both outside the noise.</dd></div>
+        <div><dt>Where this stops</dt><dd>Evidence prices, loss rates and the value of a part are my assumptions, and the results move with them. The model comparison reused card rows I had already tested on, so it is weak confirmation there. Both credit datasets only cover people who were granted credit. The error limit doesn&rsquo;t cover a population that changes over time.</dd></div>
+      </dl>
+    </div>
 
     <figure class="fig split" id="fig-voi">
       <figcaption>
-        <h3>Buy evidence only when it pays</h3>
-        <p>A credit file, a language model&rsquo;s reading of a note, a scan of a document: each costs something. The lakehouse prices the next piece of evidence against what it could save, case by case, and stops when the answer is no.</p>
-        <p>The value peaks where the call is closest. Clear cases need no second look.</p>
+        <h3>The idea behind the rule</h3>
+        <p>A credit file, a language model&rsquo;s reading of a note, a scan of a document: each can cost something. The rule prices the next piece of evidence against what it could save, case by case, and stops when the answer is no.</p>
+        <p>The value peaks where the call is closest. With one piece of evidence at one price, that is the same as buying only when unsure, so that was the rival to beat.</p>
         <label class="slide">Price of the evidence <output id="voi-out">20</output><input type="range" id="voi-price" min="0" max="70" step="1" value="20" aria-describedby="voi-read"></label>
         <label class="slide">How often it is right <output id="voi-acc-out">80%</output><input type="range" id="voi-acc" min="55" max="99" step="1" value="80" aria-describedby="voi-read"></label>
         <p id="voi-read" class="big-read" aria-live="polite"></p>
@@ -131,23 +154,23 @@
     </figure>
 
     <figure class="fig pipe" id="fig-pipe">
-      <figcaption><h3>From raw files to a decision</h3><p>Tables, free text and images travel through one governed pipeline. Select a station to see what happens there.</p></figcaption>
+      <figcaption><h3>From raw files to a decision</h3><p>The pipeline takes tables, free text and images. None of the three public datasets has all of them at once. Select a station to see what happens there.</p></figcaption>
       <div class="plot scroll-x" role="group" aria-label="Pipeline diagram"></div>
       <p class="readout" aria-live="polite">Select a station.</p>
     </figure>
 
     <div class="fig method"><h3>How the question gets a fair test</h3>
       <dl>
-        <div><dt>Written down first</dt><dd>The protocol, with what counts as failure, was committed before any model was fitted.</dd></div>
-        <div><dt>Four simple rivals</dt><dd>Buy nothing, buy everything, buy only when unsure, or always buy the same best set. If the clever policy can&rsquo;t beat them on money, it fails.</dd></div>
+        <div><dt>Written down first</dt><dd>The protocol, with what counts as failure, was committed before any model was fitted on that dataset.</dd></div>
+        <div><dt>Simple rivals</dt><dd>Buy nothing, buy everything, or buy only when unsure. If the clever rule can&rsquo;t beat all three on money, it fails. A fourth, always buying the same best set, is reported beside them.</dd></div>
         <div><dt>A limit that is certified</dt><dd>The error rate among automatic approvals is checked on cases the policy never saw, using a published method called Learn then Test. Every rival gets the same treatment.</dd></div>
-        <div><dt>30 random splits</dt><dd>Each comparison is repeated on 30 different divisions of the data, so one lucky cut can&rsquo;t carry it.</dd></div>
-        <div><dt>Causes, not just scores</dt><dd>A predictor can look useful because something else drives it. Causal discovery and adjustment run beside the models to catch that.</dd></div>
-        <div><dt>A ledger of every decision</dt><dd>What was bought, what it cost, who decided and why, in one Delta table. A decision can be replayed with or without any piece of evidence.</dd></div>
+        <div><dt>30 random splits</dt><dd>The main test is repeated on 30 different divisions of the data, so one lucky cut can&rsquo;t carry it. The twelve-model comparison used 10.</dd></div>
+        <div><dt>Causes, not just scores</dt><dd>A predictor can look useful because something else drives it. Effects were adjusted and stress-tested with DoWhy, though no check on this data can rule out a hidden cause.</dd></div>
+        <div><dt>A ledger of every decision</dt><dd>What was bought, what it answered, its price, its speed and the model version, kept in Delta tables and MLflow.</dd></div>
       </dl>
     </div>
 
-    <p class="stack"><b>Built with</b> Delta, Auto Loader, declarative pipelines, Jobs, Unity Catalog, MLflow, Asset Bundles, XGBoost and CatBoost on CUDA, FT-Transformer, a convolutional network for images, Gemini decision and language models, DoWhy.</p>
+    <p class="stack"><b>Built with</b> Delta, Auto Loader, declarative pipelines, Jobs, Unity Catalog, MLflow, Asset Bundles, XGBoost and CatBoost on CUDA, FT-Transformer, a convolutional network and DINOv2 for images, PriorLabs-TabPFN, Gemini decision and language models, DoWhy.</p>
   </div>
 </section>
 
